@@ -3,144 +3,108 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Proyek &amp; Studi Kasus — Ronal (ronal.id)</title>
-  <meta name="description" content="Portofolio proyek Ronal: RawGuna SaaS Suite, Agentic AI Bridge, KATA GRUP Media Engine, serta eCommerce enterprise Magento (Datascrip, Guardian, Bimbi).">
+  <title>Proyek — Ronal (ronal.id)</title>
+  <meta name="description" content="Daftar proyek dan inisiatif yang pernah dipimpin dan dibangun oleh Ronal di bidang e-commerce, SaaS, media digital, dan AI.">
   <link rel="canonical" href="https://ronal.id/projects">
   <link rel="icon" href="/assets/img/favicon.ico">
   <link rel="icon" type="image/png" sizes="32x32" href="/assets/img/favicon-32x32.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,wght@1,400&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/assets/css/style.css">
   <script>(function(){try{var t=localStorage.getItem('ronal_theme');if(t==='dark'){document.documentElement.setAttribute('data-theme','dark');}}catch(e){}})();</script>
 </head>
 <body>
   <header class="site-header">
     <div class="container nav-inner">
-      <a href="/" class="brand">
-        <img src="/assets/img/profile.jpeg" alt="Ronal" class="brand-avatar">
-        <span>ronal.id</span>
-        <span class="brand-tag mono">AI · SaaS</span>
-      </a>
-      <nav class="nav-links" aria-label="Navigasi Utama">
-        <a href="/" data-id="Tentang" data-en="About">Tentang</a>
-        <a href="/projects" class="active" data-id="Proyek" data-en="Projects">Proyek</a>
-        <a href="/uses" data-id="Stack &amp; AI" data-en="Uses &amp; AI">Stack &amp; AI</a>
-        <a href="/articles" data-id="Catatan" data-en="Notes">Catatan</a>
-      </nav>
-      <div class="nav-controls">
-        <button id="lang-toggle" class="pill-btn mono" type="button">ID / en</button>
-        <button id="theme-toggle" class="pill-btn mono" type="button">☾ Dark</button>
-        <button id="menu-toggle" class="pill-btn menu-toggle" type="button" aria-label="Menu">☰</button>
+      <a href="/" class="brand">ronal.id</a>
+      <div class="nav-right">
+        <nav class="nav-links" aria-label="Navigasi Utama">
+          <a href="/" data-id="Tentang" data-en="About">Tentang</a>
+          <a href="/projects" class="active" data-id="Proyek" data-en="Projects">Proyek</a>
+          <a href="/uses" data-id="Alat" data-en="Uses">Alat</a>
+          <a href="/articles" data-id="Catatan" data-en="Notes">Catatan</a>
+        </nav>
+        <div class="nav-controls">
+          <button id="lang-toggle" class="ctrl-btn mono" type="button">ID / en</button>
+          <button id="theme-toggle" class="ctrl-btn mono" type="button">☾ Dark</button>
+        </div>
       </div>
     </div>
-    <nav id="mobile-nav" class="mobile-nav">
-      <a href="/" data-id="Tentang" data-en="About">Tentang</a>
-      <a href="/projects" class="active" data-id="Proyek" data-en="Projects">Proyek</a>
-      <a href="/uses" data-id="Stack &amp; AI" data-en="Uses &amp; AI">Stack &amp; AI</a>
-      <a href="/articles" data-id="Catatan" data-en="Notes">Catatan</a>
-    </nav>
   </header>
 
   <main class="container">
-    <section class="section">
-      <div class="section-head">
-        <div>
-          <div class="section-kicker mono" data-id="PORTOFOLIO &amp; EKSPERIMEN" data-en="PORTFOLIO &amp; EXPERIMENTS">PORTOFOLIO &amp; EKSPERIMEN</div>
-          <h1 style="font-size:clamp(1.8rem,3.5vw,2.5rem);" data-id="Proyek Pilihan" data-en="Selected Projects">Proyek Pilihan</h1>
-        </div>
-      </div>
+    <section class="intro" style="padding-bottom:20px;">
+      <h1 style="margin-bottom:8px;" data-id="Proyek &amp; Inisiatif" data-en="Projects &amp; Initiatives">Proyek &amp; Inisiatif</h1>
+      <p class="intro-role" data-id="Beberapa karya dan sistem yang saya pimpin, rancang, dan kembangkan." data-en="Selected systems and initiatives I have led, architected, and built.">
+        Beberapa karya dan sistem yang saya pimpin, rancang, dan kembangkan.
+      </p>
+    </section>
 
-      <div class="filter-bar mono">
+    <section class="section" style="padding-top:20px;border-top:none;">
+      <div class="filter-bar">
         <button class="filter-btn active" data-filter="all" data-id="Semua" data-en="All">Semua</button>
-        <button class="filter-btn" data-filter="ai" data-id="AI &amp; Agents" data-en="AI &amp; Agents">AI &amp; Agents</button>
-        <button class="filter-btn" data-filter="saas" data-id="SaaS &amp; Media" data-en="SaaS &amp; Media">SaaS &amp; Media</button>
-        <button class="filter-btn" data-filter="enterprise" data-id="Enterprise eCommerce" data-en="Enterprise eCommerce">Enterprise eCommerce</button>
+        <button class="filter-btn" data-filter="enterprise" data-id="E-Commerce" data-en="E-Commerce">E-Commerce</button>
+        <button class="filter-btn" data-filter="saas" data-id="Produk &amp; Media" data-en="Products &amp; Media">Produk &amp; Media</button>
+        <button class="filter-btn" data-filter="ai" data-id="Eksplorasi AI" data-en="AI Lab">Eksplorasi AI</button>
       </div>
 
-      <div class="bento-grid">
-        <article class="card span-6 project-card" data-cat="ai">
-          <span class="card-tag mono">AI &amp; Agents</span>
-          <h3>agy-bridge (Multi-Agent Telegram Bridge)</h3>
-          <p data-id="Bridge produksi ringan (TypeScript + SQLite) yang menghubungkan Antigravity CLI dengan Telegram &amp; Discord: mendukung multi-akun, auto-recovery sesi, dokumen Office/PDF, voice note, dan cron 0-token." data-en="Lightweight production bridge (TypeScript + SQLite) connecting Antigravity CLI with Telegram &amp; Discord: multi-account switching, session auto-recovery, Office/PDF/voice attachments, and 0-token cron jobs.">
-            Bridge produksi ringan (TypeScript + SQLite) yang menghubungkan Antigravity CLI dengan Telegram &amp; Discord: mendukung multi-akun, auto-recovery sesi, dokumen Office/PDF, voice note, dan cron 0-token.
-          </p>
-          <div class="chip-row mono">
-            <span class="chip">TypeScript</span><span class="chip">grammY</span><span class="chip">SQLite</span><span class="chip">MCP</span>
-          </div>
-        </article>
+      <div class="project-item project-card" data-cat="enterprise">
+        <div class="project-top">
+          <h3>DatascripMall.ID</h3>
+          <span class="project-tag mono">PT Datascrip · 2025 — Sekarang</span>
+        </div>
+        <p data-id="Pengelolaan operasional e-commerce, penyelarasan fitur bisnis-teknis, serta integrasi ERP, payment gateway, dan marketplace." data-en="E-commerce operations management, business-engineering alignment, and ERP, payment gateway, and marketplace integrations.">
+          Pengelolaan operasional e-commerce, penyelarasan fitur bisnis-teknis, serta integrasi ERP, payment gateway, dan marketplace.
+        </p>
+      </div>
 
-        <article class="card span-6 project-card" data-cat="saas">
-          <span class="card-tag mono">SaaS Suite</span>
-          <h3>RawGuna SaaS Suite &amp; GunaWash</h3>
-          <p data-id="Ekosistem SaaS multi-tenant PT Rawguna Inovasi Nusantara: GunaSite (Web Builder), GunaWash (POS Laundry multi-outlet &amp; nota WhatsApp), serta GunaChat." data-en="Multi-tenant SaaS ecosystem by PT Rawguna Inovasi Nusantara: GunaSite (Web Builder), GunaWash (multi-outlet Laundry POS &amp; WhatsApp receipts), and GunaChat.">
-            Ekosistem SaaS multi-tenant PT Rawguna Inovasi Nusantara: GunaSite (Web Builder), GunaWash (POS Laundry multi-outlet &amp; nota WhatsApp), serta GunaChat.
-          </p>
-          <div class="chip-row mono">
-            <span class="chip">Go</span><span class="chip">Nuxt 3</span><span class="chip">PostgreSQL</span><span class="chip">Docker</span>
-          </div>
-        </article>
+      <div class="project-item project-card" data-cat="saas">
+        <div class="project-top">
+          <h3><a href="https://rawguna.com" target="_blank" rel="noopener" class="prose-link">RawGuna</a></h3>
+          <span class="project-tag mono">SaaS Suite</span>
+        </div>
+        <p data-id="Platform solusi digital multi-tenant termasuk GunaSite, GunaWash (POS Laundry multi-outlet), dan GunaChat untuk membantu operasional UMKM." data-en="Multi-tenant digital solutions platform including GunaSite, GunaWash (multi-outlet Laundry POS), and GunaChat for growing businesses.">
+          Platform solusi digital multi-tenant termasuk GunaSite, GunaWash (POS Laundry multi-outlet), dan GunaChat untuk membantu operasional UMKM.
+        </p>
+      </div>
 
-        <article class="card span-6 project-card" data-cat="saas">
-          <span class="card-tag mono">Media Infrastructure</span>
-          <h3>KATA GRUP News Portals</h3>
-          <p data-id="Platform berita modern berkecepatan tinggi (katasatu.co.id, katarakyat.com, expresi.co) menggunakan Next.js 16 + Payload CMS, Google News sitemap otomatis, dan micro-caching Nginx." data-en="High-speed modern newsroom platforms (katasatu.co.id, katarakyat.com, expresi.co) powered by Next.js 16 + Payload CMS, automated Google News sitemaps, and Nginx micro-caching.">
-            Platform berita modern berkecepatan tinggi (katasatu.co.id, katarakyat.com, expresi.co) menggunakan Next.js 16 + Payload CMS, Google News sitemap otomatis, dan micro-caching Nginx.
-          </p>
-          <div class="chip-row mono">
-            <span class="chip">Next.js 16</span><span class="chip">Payload CMS</span><span class="chip">Nginx</span>
-          </div>
-        </article>
+      <div class="project-item project-card" data-cat="saas">
+        <div class="project-top">
+          <h3>KATA GRUP Media Network</h3>
+          <span class="project-tag mono">Digital Media</span>
+        </div>
+        <p data-id="Modernisasi infrastruktur dan migrasi portal berita regional (katasatu.co.id, katarakyat.com, expresi.co) agar lebih cepat, aman, dan ramah SEO." data-en="Infrastructure modernization and migration of regional news portals (katasatu.co.id, katarakyat.com, expresi.co) for speed, security, and SEO.">
+          Modernisasi infrastruktur dan migrasi portal berita regional (katasatu.co.id, katarakyat.com, expresi.co) agar lebih cepat, aman, dan ramah SEO.
+        </p>
+      </div>
 
-        <article class="card span-6 project-card" data-cat="ai">
-          <span class="card-tag mono">AI Research</span>
-          <h3 data-id="Benchmark Efisiensi Token Edge SLM" data-en="Edge SLM Token Efficiency Benchmark">Benchmark Efisiensi Token Edge SLM</h3>
-          <p data-id="Eksperimen riset S2 MTI UPH mengevaluasi Prefix KV-Cache, Constrained JSON (GBNF), dan Prompt Compaction pada model Qwen2.5-1.5B di kontainer terbatas sumber daya." data-en="M.Sc. Informatics (UPH) research evaluating Prefix KV-Cache, Constrained JSON (GBNF), and Prompt Compaction on Qwen2.5-1.5B in resource-constrained containers.">
-            Eksperimen riset S2 MTI UPH mengevaluasi Prefix KV-Cache, Constrained JSON (GBNF), dan Prompt Compaction pada model Qwen2.5-1.5B di kontainer terbatas sumber daya.
-          </p>
-          <div class="chip-row mono">
-            <span class="chip">llama.cpp</span><span class="chip">GBNF</span><span class="chip">Python</span><span class="chip">cgroups</span>
-          </div>
-        </article>
+      <div class="project-item project-card" data-cat="ai">
+        <div class="project-top">
+          <h3><a href="https://github.com/goperonal/agy-bridge" target="_blank" rel="noopener" class="prose-link">agy-bridge</a></h3>
+          <span class="project-tag mono">AI Workflow · Open Source</span>
+        </div>
+        <p data-id="Jembatan komunikasi ringan antara CLI AI dan Telegram/Discord untuk otomatisasi tugas harian, dokumentasi, serta pemantauan server." data-en="Lightweight bridge connecting AI CLI agents with Telegram/Discord for daily workflow automation, documentation, and server monitoring.">
+          Jembatan komunikasi ringan antara CLI AI dan Telegram/Discord untuk otomatisasi tugas harian, dokumentasi, serta pemantauan server.
+        </p>
+      </div>
 
-        <article class="card span-4 project-card" data-cat="enterprise">
-          <img src="/assets/img/datascrip-logo.png" alt="Datascrip" class="project-logo">
-          <h3>Datascrip eCommerce</h3>
-          <p data-id="Memimpin pengembangan &amp; arsitektur platform eCommerce B2B/B2C enterprise berbasis Magento untuk distribusi produk kantor &amp; teknologi." data-en="Led enterprise B2B/B2C Magento eCommerce architecture and delivery for office &amp; technology distribution.">
-            Memimpin pengembangan &amp; arsitektur platform eCommerce B2B/B2C enterprise berbasis Magento untuk distribusi produk kantor &amp; teknologi.
-          </p>
-          <div class="chip-row mono"><span class="chip">Magento</span><span class="chip">Tech Lead</span></div>
-        </article>
-
-        <article class="card span-4 project-card" data-cat="enterprise">
-          <img src="/assets/img/guardian-logo.png" alt="Guardian" class="project-logo">
-          <h3>Guardian Indonesia</h3>
-          <p data-id="Implementasi antarmuka frontend skalabel dan optimasi performa platform retail kesehatan &amp; kecantikan skala nasional." data-en="Scalable frontend engineering and performance optimization for a national health &amp; beauty retail platform.">
-            Implementasi antarmuka frontend skalabel dan optimasi performa platform retail kesehatan &amp; kecantikan skala nasional.
-          </p>
-          <div class="chip-row mono"><span class="chip">Magento</span><span class="chip">Frontend</span></div>
-        </article>
-
-        <article class="card span-4 project-card" data-cat="enterprise">
-          <img src="/assets/img/bimbi-logo.png" alt="Bimbi" class="project-logo">
-          <h3>Bimbi Luxury Retail</h3>
-          <p data-id="Pengembangan UI/UX dan kustomisasi storefront eCommerce fashion dengan fokus kecepatan render dan konversi mobile." data-en="UI/UX engineering and custom fashion eCommerce storefront focused on render speed and mobile conversion.">
-            Pengembangan UI/UX dan kustomisasi storefront eCommerce fashion dengan fokus kecepatan render dan konversi mobile.
-          </p>
-          <div class="chip-row mono"><span class="chip">Magento</span><span class="chip">UI/UX</span></div>
-        </article>
+      <div class="project-item project-card" data-cat="enterprise">
+        <div class="project-top">
+          <h3>Guardian Indonesia &amp; Bimbi</h3>
+          <span class="project-tag mono">Enterprise Retail</span>
+        </div>
+        <p data-id="Pengembangan antarmuka e-commerce skala besar, optimasi kecepatan halaman, serta integrasi OMS dan sistem ERP klien." data-en="Large-scale retail e-commerce storefronts, frontend performance optimization, and client OMS/ERP integrations.">
+          Pengembangan antarmuka e-commerce skala besar, optimasi kecepatan halaman, serta integrasi OMS dan sistem ERP klien.
+        </p>
       </div>
     </section>
   </main>
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <div class="mono">© 2026 Ronal</div>
-      <div class="social-row mono">
-        <a href="/">Home</a>
-        <a href="/uses">Uses</a>
-        <a href="mailto:me@ronal.id">me@ronal.id</a>
-      </div>
+      <span class="mono">© 2026 Ronal</span>
+      <a href="mailto:me@ronal.id" class="prose-link mono">me@ronal.id</a>
     </div>
   </footer>
   <script src="/assets/js/site.js"></script>
