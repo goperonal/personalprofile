@@ -104,12 +104,17 @@ a { color: inherit; text-decoration: none; }
   padding: 0 24px;
 }
 
-/* Floating Glass Navbar */
+/* Floating Glass Navbar (Desktop) / Flush Frosted Bar (Mobile) */
 .site-header {
   position: sticky;
-  top: 12px;
+  top: 0;
   z-index: 50;
-  padding: 0 16px;
+  padding: 12px 16px 0;
+  transition: padding 0.2s ease, background-color 0.2s ease;
+}
+
+.site-header.scrolled {
+  padding-top: 8px;
 }
 
 .nav-pill {
@@ -118,7 +123,7 @@ a { color: inherit; text-decoration: none; }
   height: 60px;
   padding: 0 12px 0 14px;
   border-radius: 16px;
-  background: var(--surface);
+  background: color-mix(in srgb, var(--surface-solid) 86%, transparent);
   backdrop-filter: blur(20px);
   -webkit-backdrop-filter: blur(20px);
   border: 1px solid var(--border);
@@ -127,6 +132,12 @@ a { color: inherit; text-decoration: none; }
   align-items: center;
   justify-content: space-between;
   gap: 10px;
+  transition: box-shadow 0.2s ease, background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.site-header.scrolled .nav-pill {
+  background: color-mix(in srgb, var(--surface-solid) 94%, transparent);
+  box-shadow: 0 12px 32px -12px rgba(15, 23, 42, 0.14);
 }
 
 .brand {
@@ -780,8 +791,36 @@ a { color: inherit; text-decoration: none; }
 /* Mobile */
 @media (max-width: 680px) {
   .container { padding: 0 18px; }
-  .site-header { top: 8px; padding: 0 12px; }
-  .nav-pill { height: 52px; padding: 0 10px 0 12px; border-radius: 14px; }
+  .site-header,
+  .site-header.scrolled {
+    top: 0;
+    padding: 0;
+  }
+  .nav-pill,
+  .site-header.scrolled .nav-pill {
+    max-width: 100%;
+    height: 56px;
+    padding: 0 14px;
+    border-radius: 0;
+    border-left: none;
+    border-right: none;
+    border-top: none;
+    border-bottom: 1px solid var(--border);
+    background: color-mix(in srgb, var(--surface-solid) 92%, transparent);
+    box-shadow: 0 4px 18px -10px rgba(15, 23, 42, 0.12);
+  }
+  .mobile-nav {
+    margin: 0;
+    border-radius: 0 0 16px 16px;
+    border-top: none;
+    border-left: none;
+    border-right: none;
+    padding: 10px 14px 14px;
+    background: color-mix(in srgb, var(--surface-solid) 97%, transparent);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    box-shadow: 0 18px 36px -14px rgba(15, 23, 42, 0.18);
+  }
   .nav-links { display: none; }
   .menu-toggle { display: inline-flex; }
   .ctrl-btn { height: 32px; padding: 0 9px; font-size: 0.74rem; }

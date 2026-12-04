@@ -60,10 +60,33 @@
       });
     }
 
+    const header = document.querySelector('.site-header');
+    if (header) {
+      const onScroll = () => header.classList.toggle('scrolled', window.scrollY > 12);
+      onScroll();
+      window.addEventListener('scroll', onScroll, { passive: true });
+    }
+
     const menuBtn = document.getElementById('menu-toggle');
     const mobileNav = document.getElementById('mobile-nav');
     if (menuBtn && mobileNav) {
-      menuBtn.addEventListener('click', () => mobileNav.classList.toggle('open'));
+      const setMenuOpen = (open) => {
+        mobileNav.classList.toggle('open', open);
+        menuBtn.textContent = open ? '✕' : '☰';
+        menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      };
+      menuBtn.addEventListener('click', (e) => {
+        e.stopPropagation();
+        setMenuOpen(!mobileNav.classList.contains('open'));
+      });
+      mobileNav.querySelectorAll('a').forEach((link) => {
+        link.addEventListener('click', () => setMenuOpen(false));
+      });
+      document.addEventListener('click', (e) => {
+        if (mobileNav.classList.contains('open') && !mobileNav.contains(e.target) && e.target !== menuBtn) {
+          setMenuOpen(false);
+        }
+      });
     }
 
     // Project filters
