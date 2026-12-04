@@ -4,75 +4,91 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Uses — Ronal (ronal.id)</title>
-  <meta name="description" content="Perangkat dan tools produktivitas serta AI yang saya gunakan sehari-hari.">
+  <meta name="description" content="Workstation, software, dan AI tools yang digunakan Ronal sehari-hari.">
   <link rel="canonical" href="https://ronal.id/uses">
   <link rel="icon" href="/assets/img/favicon.ico">
   <link rel="icon" type="image/png" sizes="32x32" href="/assets/img/favicon-32x32.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/assets/css/style.css">
   <script>(function(){try{var t=localStorage.getItem('ronal_theme');if(t==='dark'){document.documentElement.setAttribute('data-theme','dark');}}catch(e){}})();</script>
 </head>
 <body>
+  <div class="aurora-bg" aria-hidden="true">
+    <div class="aurora-orb orb-1"></div>
+    <div class="aurora-orb orb-2"></div>
+  </div>
+
   <header class="site-header">
-    <div class="container nav-inner">
-      <a href="/" class="brand">ronal.id</a>
-      <div class="nav-right">
-        <nav class="nav-links" aria-label="Navigasi Utama">
-          <a href="/" data-id="About" data-en="About">About</a>
-          <a href="/projects" data-id="Projects" data-en="Projects">Projects</a>
-          <a href="/uses" class="active" data-id="Uses" data-en="Uses">Uses</a>
-          <a href="/articles" data-id="Notes" data-en="Notes">Notes</a>
-        </nav>
-        <div class="nav-controls">
-          <button id="lang-toggle" class="ctrl-btn mono" type="button">ID / en</button>
-          <button id="theme-toggle" class="ctrl-btn mono" type="button">☾ Dark</button>
-        </div>
+    <div class="nav-pill">
+      <a href="/" class="brand">
+        <img src="/assets/img/ronal-avatar.jpg" alt="Ronal Avatar" class="brand-avatar">
+        <span>ronal.id</span>
+      </a>
+      <nav class="nav-links" aria-label="Navigasi Utama">
+        <a href="/">About</a>
+        <a href="/projects">Projects</a>
+        <a href="/uses" class="active">Uses</a>
+        <a href="/articles">Notes</a>
+      </nav>
+      <div class="nav-controls">
+        <button id="lang-toggle" class="ctrl-btn mono" type="button">ID / en</button>
+        <button id="theme-toggle" class="ctrl-btn mono" type="button">☾ Dark</button>
+        <button id="menu-toggle" class="ctrl-btn menu-toggle" type="button" aria-label="Menu">☰</button>
       </div>
     </div>
+    <nav id="mobile-nav" class="mobile-nav">
+      <a href="/">About</a>
+      <a href="/projects">Projects</a>
+      <a href="/uses" class="active">Uses</a>
+      <a href="/articles">Notes</a>
+    </nav>
   </header>
 
   <main class="container">
-    <section class="page-head">
-      <h1>Uses</h1>
-      <p data-id="Tools dan ekosistem AI yang saya pakai sehari-hari untuk kerja, manajemen tim, dan riset." data-en="Tools and AI workflows I rely on daily for work, team management, and research.">
-        Tools dan ekosistem AI yang saya pakai sehari-hari untuk kerja, manajemen tim, dan riset.
-      </p>
-    </section>
+    <section class="section" style="padding-top:52px;">
+      <div class="section-head">
+        <div>
+          <div class="section-kicker mono">SETUP &amp; DAILY TOOLS</div>
+          <h1 style="font-size:clamp(2rem,4vw,2.7rem);">Uses</h1>
+        </div>
+      </div>
 
-    <section class="section" style="padding-top:28px;">
       <div class="grid-2">
-        <article class="card">
-          <div class="card-meta mono">Knowledge Base</div>
-          <h3>Obsidian</h3>
-          <p data-id="Pusat catatan pribadi, dokumentasi arsitektur, dan basis pengetahuan riset yang selalu tersinkronisasi lintas perangkat." data-en="Personal knowledge base for architecture notes, documentation, and research synced across devices.">
-            Pusat catatan pribadi, dokumentasi arsitektur, dan basis pengetahuan riset yang selalu tersinkronisasi lintas perangkat.
-          </p>
+        <article class="glass-card">
+          <div class="work-header" style="margin-bottom:14px;"><span class="work-tag mono">Workstation</span></div>
+          <ul class="uses-list">
+            <li><strong>MacBook Air (M1, 2020)</strong><span data-id="Perangkat kerja utama yang ringan, senyap, dan andal untuk operasional harian." data-en="Lightweight, silent, and reliable daily driver.">Perangkat kerja utama yang ringan, senyap, dan andal untuk operasional harian.</span></li>
+            <li><strong>Apple Magic Keyboard</strong><span data-id="Nyaman untuk mengetik panjang dan manajemen proyek." data-en="Clean and comfortable for long writing and management sessions.">Nyaman untuk mengetik panjang dan manajemen proyek.</span></li>
+            <li><strong>Fantech OC-A259 Office Chair</strong><span data-id="Kursi ergonomis untuk sesi fokus panjang di depan layar." data-en="Ergonomic seating for long focus sessions.">Kursi ergonomis untuk sesi fokus panjang di depan layar.</span></li>
+          </ul>
         </article>
 
-        <article class="card">
-          <div class="card-meta mono">AI Workflow</div>
-          <h3>Antigravity CLI &amp; MCP</h3>
-          <p data-id="Asisten AI di terminal yang terintegrasi langsung dengan alur kerja harian, manajemen task, dan otomasi operasional." data-en="Terminal-native AI assistant integrated into daily engineering, task management, and operations.">
-            Asisten AI di terminal yang terintegrasi langsung dengan alur kerja harian, manajemen task, dan otomasi operasional.
-          </p>
+        <article class="glass-card">
+          <div class="work-header" style="margin-bottom:14px;"><span class="work-tag mono">AI &amp; Knowledge</span></div>
+          <ul class="uses-list">
+            <li><strong>Antigravity CLI &amp; MCP</strong><span data-id="Asisten AI di terminal untuk otomasi workflow, dokumentasi, dan monitoring." data-en="Terminal-native AI assistant for workflow automation, docs, and monitoring.">Asisten AI di terminal untuk otomasi workflow, dokumentasi, dan monitoring.</span></li>
+            <li><strong>Obsidian</strong><span data-id="Pusat catatan arsitektur, proyek, dan riset S2 yang tersinkronisasi lintas perangkat." data-en="Central knowledge base for architecture, projects, and graduate research.">Pusat catatan arsitektur, proyek, dan riset S2 yang tersinkronisasi lintas perangkat.</span></li>
+            <li><strong>Plane (Self-Hosted)</strong><span data-id="Manajemen sprint, roadmap produk, dan kolaborasi tim." data-en="Sprint planning, product roadmaps, and team collaboration.">Manajemen sprint, roadmap produk, dan kolaborasi tim.</span></li>
+          </ul>
         </article>
 
-        <article class="card">
-          <div class="card-meta mono">Project Tracking</div>
-          <h3>Plane (Self-Hosted)</h3>
-          <p data-id="Mengelola roadmap produk, pembagian sprint, dan kolaborasi tim engineering." data-en="Managing product roadmaps, sprints, and engineering team collaboration.">
-            Mengelola roadmap produk, pembagian sprint, dan kolaborasi tim engineering.
-          </p>
+        <article class="glass-card">
+          <div class="work-header" style="margin-bottom:14px;"><span class="work-tag mono">Development</span></div>
+          <ul class="uses-list">
+            <li><strong>Sublime Text 4</strong><span data-id="Editor cepat dan ringan untuk inspeksi kode harian." data-en="Fast, lightweight editor for daily code inspection.">Editor cepat dan ringan untuk inspeksi kode harian.</span></li>
+            <li><strong>iTerm2</strong><span data-id="Terminal favorit untuk sesi SSH dan manajemen server." data-en="Go-to terminal for SSH and server management.">Terminal favorit untuk sesi SSH dan manajemen server.</span></li>
+            <li><strong>Navicat Premium</strong><span data-id="Eksplorasi dan pengelolaan database secara visual." data-en="Visual database exploration and administration.">Eksplorasi dan pengelolaan database secara visual.</span></li>
+          </ul>
         </article>
 
-        <article class="card">
-          <div class="card-meta mono">Philosophy</div>
-          <h3 data-id="Simpel &amp; Andal" data-en="Simple &amp; Reliable">Simpel &amp; Andal</h3>
-          <p data-id="Situs ini sendiri sengaja dibangun dengan HTML statis murni tanpa database — ringan, cepat, dan minim beban maintenance." data-en="This site itself is intentionally built with plain static HTML and zero database — fast, light, and effortless to maintain.">
-            Situs ini sendiri sengaja dibangun dengan HTML statis murni tanpa database — ringan, cepat, dan minim beban maintenance.
-          </p>
+        <article class="glass-card">
+          <div class="work-header" style="margin-bottom:14px;"><span class="work-tag mono">Design &amp; Productivity</span></div>
+          <ul class="uses-list">
+            <li><strong>Figma</strong><span data-id="Kolaborasi desain UI/UX, wireframe, dan review produk." data-en="UI/UX design collaboration, wireframing, and product reviews.">Kolaborasi desain UI/UX, wireframe, dan review produk.</span></li>
+            <li><strong>Alfred, Reflect &amp; Focus</strong><span data-id="Launcher cepat, catatan harian, dan menjaga fokus kerja." data-en="Quick launcher, daily notes, and deep work focus.">Launcher cepat, catatan harian, dan menjaga fokus kerja.</span></li>
+          </ul>
         </article>
       </div>
     </section>
@@ -80,8 +96,8 @@
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <span class="mono">© 2026 Ronal</span>
-      <a href="mailto:me@ronal.id" class="mono">me@ronal.id</a>
+      <span class="mono">© 2026 Ronal · ronal.id</span>
+      <a href="mailto:me@ronal.id" class="work-link mono">me@ronal.id</a>
     </div>
   </footer>
   <script src="/assets/js/site.js"></script>

@@ -4,90 +4,135 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Projects — Ronal (ronal.id)</title>
-  <meta name="description" content="Daftar proyek e-commerce, produk SaaS, media digital, dan eksplorasi AI oleh Ronal.">
+  <meta name="description" content="Kumpulan karya dan proyek Ronal: DatascripMall.ID, Guardian Indonesia, Bimbi, RawGuna, KATA GRUP, dan agy-bridge.">
   <link rel="canonical" href="https://ronal.id/projects">
   <link rel="icon" href="/assets/img/favicon.ico">
   <link rel="icon" type="image/png" sizes="32x32" href="/assets/img/favicon-32x32.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/assets/css/style.css">
   <script>(function(){try{var t=localStorage.getItem('ronal_theme');if(t==='dark'){document.documentElement.setAttribute('data-theme','dark');}}catch(e){}})();</script>
 </head>
 <body>
+  <div class="aurora-bg" aria-hidden="true">
+    <div class="aurora-orb orb-1"></div>
+    <div class="aurora-orb orb-2"></div>
+  </div>
+
   <header class="site-header">
-    <div class="container nav-inner">
-      <a href="/" class="brand">ronal.id</a>
-      <div class="nav-right">
-        <nav class="nav-links" aria-label="Navigasi Utama">
-          <a href="/" data-id="About" data-en="About">About</a>
-          <a href="/projects" class="active" data-id="Projects" data-en="Projects">Projects</a>
-          <a href="/uses" data-id="Uses" data-en="Uses">Uses</a>
-          <a href="/articles" data-id="Notes" data-en="Notes">Notes</a>
-        </nav>
-        <div class="nav-controls">
-          <button id="lang-toggle" class="ctrl-btn mono" type="button">ID / en</button>
-          <button id="theme-toggle" class="ctrl-btn mono" type="button">☾ Dark</button>
-        </div>
+    <div class="nav-pill">
+      <a href="/" class="brand">
+        <img src="/assets/img/ronal-avatar.jpg" alt="Ronal Avatar" class="brand-avatar">
+        <span>ronal.id</span>
+      </a>
+      <nav class="nav-links" aria-label="Navigasi Utama">
+        <a href="/">About</a>
+        <a href="/projects" class="active">Projects</a>
+        <a href="/uses">Uses</a>
+        <a href="/articles">Notes</a>
+      </nav>
+      <div class="nav-controls">
+        <button id="lang-toggle" class="ctrl-btn mono" type="button">ID / en</button>
+        <button id="theme-toggle" class="ctrl-btn mono" type="button">☾ Dark</button>
+        <button id="menu-toggle" class="ctrl-btn menu-toggle" type="button" aria-label="Menu">☰</button>
       </div>
     </div>
+    <nav id="mobile-nav" class="mobile-nav">
+      <a href="/">About</a>
+      <a href="/projects" class="active">Projects</a>
+      <a href="/uses">Uses</a>
+      <a href="/articles">Notes</a>
+    </nav>
   </header>
 
   <main class="container">
-    <section class="page-head">
-      <h1>Projects</h1>
-      <p data-id="Beberapa proyek dan inisiatif yang saya pimpin, kelola, dan kembangkan." data-en="Selected projects and initiatives I have led, managed, and built.">
-        Beberapa proyek dan inisiatif yang saya pimpin, kelola, dan kembangkan.
-      </p>
-    </section>
+    <section class="section" style="padding-top:52px;">
+      <div class="section-head">
+        <div>
+          <div class="section-kicker mono">PORTFOLIO &amp; INITIATIVES</div>
+          <h1 style="font-size:clamp(2rem,4vw,2.7rem);" data-id="Karya &amp; Projects" data-en="Works &amp; Projects">Karya &amp; Projects</h1>
+        </div>
+      </div>
 
-    <section class="section" style="padding-top:28px;">
       <div class="filter-bar">
         <button class="filter-btn active" data-filter="all" data-id="Semua" data-en="All">Semua</button>
         <button class="filter-btn" data-filter="enterprise">E-Commerce</button>
         <button class="filter-btn" data-filter="saas">SaaS &amp; Media</button>
-        <button class="filter-btn" data-filter="ai">AI &amp; Automation</button>
+        <button class="filter-btn" data-filter="ai">AI &amp; Open Source</button>
       </div>
 
-      <div class="grid-2">
-        <article class="card project-card" data-cat="enterprise">
-          <div class="card-meta mono">PT Datascrip · 2025 — Sekarang</div>
+      <div class="grid-3">
+        <article class="glass-card project-card" data-cat="enterprise">
+          <div class="work-header">
+            <div class="work-logo-box"><img src="/assets/img/datascrip-logo.png" alt="DatascripMall.ID"></div>
+            <span class="work-tag mono">E-Commerce</span>
+          </div>
           <h3>DatascripMall.ID</h3>
-          <p data-id="Mengelola stabilitas operasional e-commerce, koordinasi pengembangan fitur bisnis-teknis, serta integrasi ERP, payment gateway, dan marketplace." data-en="Managing e-commerce operations stability, business-engineering feature delivery, and ERP, payment gateway, and marketplace integrations.">
-            Mengelola stabilitas operasional e-commerce, koordinasi pengembangan fitur bisnis-teknis, serta integrasi ERP, payment gateway, dan marketplace.
+          <p data-id="Platform e-commerce resmi PT Datascrip dengan integrasi ERP, payment gateway, marketplace, dan monitoring operasional end-to-end." data-en="Official e-commerce platform of PT Datascrip with ERP, payment gateway, marketplace integrations, and end-to-end operations.">
+            Platform e-commerce resmi PT Datascrip dengan integrasi ERP, payment gateway, marketplace, dan monitoring operasional end-to-end.
           </p>
+          <a href="https://datascripmall.id/" target="_blank" rel="noopener" class="work-link mono">datascripmall.id ↗</a>
         </article>
 
-        <article class="card project-card" data-cat="saas">
-          <div class="card-meta mono">PT Rawguna Inovasi Nusantara</div>
-          <h3><a href="https://rawguna.com" target="_blank" rel="noopener">RawGuna SaaS Suite →</a></h3>
-          <p data-id="Ekosistem produk SaaS untuk bisnis modern, mencakup GunaSite (Web Builder), GunaWash (POS Laundry multi-outlet), dan GunaChat." data-en="SaaS product ecosystem for modern businesses, including GunaSite (Web Builder), GunaWash (multi-outlet Laundry POS), and GunaChat.">
-            Ekosistem produk SaaS untuk bisnis modern, mencakup GunaSite (Web Builder), GunaWash (POS Laundry multi-outlet), dan GunaChat.
+        <article class="glass-card project-card" data-cat="enterprise">
+          <div class="work-header">
+            <div class="work-logo-box"><img src="/assets/img/guardian-logo.png" alt="Guardian Indonesia"></div>
+            <span class="work-tag mono">Enterprise Retail</span>
+          </div>
+          <h3>Guardian Indonesia</h3>
+          <p data-id="Pengembangan e-commerce retail kesehatan &amp; kecantikan skala nasional lengkap dengan optimasi performa dan integrasi OMS." data-en="National health &amp; beauty retail e-commerce platform with performance optimization and OMS integration.">
+            Pengembangan e-commerce retail kesehatan &amp; kecantikan skala nasional lengkap dengan optimasi performa dan integrasi OMS.
           </p>
+          <a href="https://guardianindonesia.co.id/" target="_blank" rel="noopener" class="work-link mono">guardianindonesia.co.id ↗</a>
         </article>
 
-        <article class="card project-card" data-cat="saas">
-          <div class="card-meta mono">Digital Media</div>
-          <h3>KATA GRUP Media Network</h3>
-          <p data-id="Modernisasi infrastruktur dan migrasi jaringan portal berita regional (katasatu.co.id, katarakyat.com, expresi.co) agar lebih cepat, aman, dan ramah SEO." data-en="Infrastructure modernization and migration of regional news portals (katasatu.co.id, katarakyat.com, expresi.co) for speed, security, and SEO.">
-            Modernisasi infrastruktur dan migrasi jaringan portal berita regional (katasatu.co.id, katarakyat.com, expresi.co) agar lebih cepat, aman, dan ramah SEO.
+        <article class="glass-card project-card" data-cat="enterprise">
+          <div class="work-header">
+            <div class="work-logo-box"><img src="/assets/img/bimbi-logo.png" alt="Bimbi"></div>
+            <span class="work-tag mono">Luxury Retail</span>
+          </div>
+          <h3>Bimbi</h3>
+          <p data-id="Storefront e-commerce fashion premium dengan kustomisasi UI/UX, kecepatan render optimal, dan alur belanja mobile-first." data-en="Premium fashion e-commerce storefront with custom UI/UX, fast rendering, and mobile-first shopping experience.">
+            Storefront e-commerce fashion premium dengan kustomisasi UI/UX, kecepatan render optimal, dan alur belanja mobile-first.
           </p>
+          <a href="https://bimbi.com/" target="_blank" rel="noopener" class="work-link mono">bimbi.com ↗</a>
         </article>
 
-        <article class="card project-card" data-cat="ai">
-          <div class="card-meta mono">Open Source · AI Workflow</div>
-          <h3><a href="https://github.com/goperonal/agy-bridge" target="_blank" rel="noopener">agy-bridge →</a></h3>
-          <p data-id="Bridge ringan yang menghubungkan AI CLI dengan Telegram dan Discord untuk produktivitas harian, dokumentasi, dan monitoring operasional." data-en="Lightweight bridge connecting AI CLI with Telegram and Discord for daily productivity, documentation, and operational monitoring.">
-            Bridge ringan yang menghubungkan AI CLI dengan Telegram dan Discord untuk produktivitas harian, dokumentasi, dan monitoring operasional.
+        <article class="glass-card project-card" data-cat="saas">
+          <div class="work-header">
+            <div class="work-mono-icon">RG</div>
+            <span class="work-tag mono">SaaS Suite</span>
+          </div>
+          <h3>RawGuna</h3>
+          <p data-id="Platform SaaS &amp; solusi digital untuk bisnis modern — termasuk GunaSite, GunaWash (POS Laundry multi-outlet), dan GunaChat." data-en="SaaS &amp; digital solutions platform for modern businesses — including GunaSite, GunaWash (multi-outlet Laundry POS), and GunaChat.">
+            Platform SaaS &amp; solusi digital untuk bisnis modern — termasuk GunaSite, GunaWash (POS Laundry multi-outlet), dan GunaChat.
           </p>
+          <a href="https://rawguna.com/" target="_blank" rel="noopener" class="work-link mono">rawguna.com ↗</a>
         </article>
 
-        <article class="card project-card" data-cat="enterprise">
-          <div class="card-meta mono">Enterprise Retail</div>
-          <h3>Guardian Indonesia &amp; Bimbi</h3>
-          <p data-id="Pengembangan storefront e-commerce berskala besar, optimasi kecepatan halaman, serta integrasi OMS dan ERP klien." data-en="Large-scale retail e-commerce storefronts, frontend performance optimization, and client OMS/ERP integrations.">
-            Pengembangan storefront e-commerce berskala besar, optimasi kecepatan halaman, serta integrasi OMS dan ERP klien.
+        <article class="glass-card project-card" data-cat="saas">
+          <div class="work-header">
+            <div class="work-mono-icon">KG</div>
+            <span class="work-tag mono">Digital Media</span>
+          </div>
+          <h3>KATA GRUP Media</h3>
+          <p data-id="Modernisasi infrastruktur jaringan portal berita (katasatu.co.id, katarakyat.com, expresi.co) agar cepat, aman, dan SEO-ready." data-en="Infrastructure modernization for regional news portals (katasatu.co.id, katarakyat.com, expresi.co) built for speed and SEO.">
+            Modernisasi infrastruktur jaringan portal berita (katasatu.co.id, katarakyat.com, expresi.co) agar cepat, aman, dan SEO-ready.
           </p>
+          <a href="https://katasatu.co.id/" target="_blank" rel="noopener" class="work-link mono">katasatu.co.id ↗</a>
+        </article>
+
+        <article class="glass-card project-card" data-cat="ai">
+          <div class="work-header">
+            <div class="work-mono-icon">AI</div>
+            <span class="work-tag mono">Open Source</span>
+          </div>
+          <h3>agy-bridge &amp; AI Lab</h3>
+          <p data-id="Eksplorasi AI agent dan bridge komunikasi Telegram/Discord untuk otomasi workflow harian, dokumentasi, dan operasional server." data-en="AI agent explorations and Telegram/Discord bridge for daily workflow automation, documentation, and server operations.">
+            Eksplorasi AI agent dan bridge komunikasi Telegram/Discord untuk otomasi workflow harian, dokumentasi, dan operasional server.
+          </p>
+          <a href="https://github.com/goperonal/agy-bridge" target="_blank" rel="noopener" class="work-link mono">github.com/goperonal/agy-bridge ↗</a>
         </article>
       </div>
     </section>
@@ -95,8 +140,8 @@
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <span class="mono">© 2026 Ronal</span>
-      <a href="mailto:me@ronal.id" class="mono">me@ronal.id</a>
+      <span class="mono">© 2026 Ronal · ronal.id</span>
+      <a href="mailto:me@ronal.id" class="work-link mono">me@ronal.id</a>
     </div>
   </footer>
   <script src="/assets/js/site.js"></script>

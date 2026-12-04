@@ -1,4 +1,4 @@
-/* ronal.id — Theme (Light default) + Bilingual (ID default / EN) + Project Filter */
+/* ronal.id — Theme (Light default), Bilingual (ID default / EN), Filters & Scroll Reveal */
 (function () {
   const THEME_KEY = 'ronal_theme';
   const LANG_KEY = 'ronal_lang';
@@ -21,7 +21,6 @@
     const btn = document.getElementById('lang-toggle');
     if (btn) {
       btn.textContent = lang === 'id' ? 'ID / en' : 'id / EN';
-      btn.setAttribute('aria-label', lang === 'id' ? 'Switch to English' : 'Ganti ke Bahasa Indonesia');
     }
   }
 
@@ -52,12 +51,10 @@
     const menuBtn = document.getElementById('menu-toggle');
     const mobileNav = document.getElementById('mobile-nav');
     if (menuBtn && mobileNav) {
-      menuBtn.addEventListener('click', () => {
-        mobileNav.classList.toggle('open');
-      });
+      menuBtn.addEventListener('click', () => mobileNav.classList.toggle('open'));
     }
 
-    // Project category filters
+    // Project filters
     const filterBtns = document.querySelectorAll('.filter-btn');
     const projectCards = document.querySelectorAll('.project-card');
     filterBtns.forEach((btn) => {
@@ -66,10 +63,28 @@
         filterBtns.forEach((b) => b.classList.remove('active'));
         btn.classList.add('active');
         projectCards.forEach((card) => {
-          const cardCat = card.getAttribute('data-cat');
-          card.hidden = cat !== 'all' && cardCat !== cat;
+          card.hidden = cat !== 'all' && card.getAttribute('data-cat') !== cat;
         });
       });
     });
+
+    // Smooth scroll reveal
+    const reveals = document.querySelectorAll('.reveal');
+    if ('IntersectionObserver' in window) {
+      const obs = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((e) => {
+            if (e.isIntersecting) {
+              e.target.classList.add('visible');
+              obs.unobserve(e.target);
+            }
+          });
+        },
+        { threshold: 0.08 }
+      );
+      reveals.forEach((el) => obs.observe(el));
+    } else {
+      reveals.forEach((el) => el.classList.add('visible'));
+    }
   });
 })();

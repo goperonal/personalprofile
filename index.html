@@ -4,18 +4,18 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Ronal — IT Manager &amp; AI Enthusiast</title>
-  <meta name="description" content="Ronal — Assistant IT Manager di PT Datascrip (DatascripMall.ID), berpengalaman lebih dari 10 tahun di dunia IT, e-commerce, kepemimpinan tim teknologi, dan eksplorasi AI.">
+  <meta name="description" content="Ronal — Assistant IT Manager di PT Datascrip (DatascripMall.ID), berpengalaman 10+ tahun di e-commerce, kepemimpinan tim teknologi, produk SaaS (RawGuna), dan eksplorasi AI.">
   <link rel="canonical" href="https://ronal.id/">
   <meta property="og:title" content="Ronal — IT Manager &amp; AI Enthusiast">
-  <meta property="og:description" content="IT Manager dengan latar belakang Frontend Developer &amp; Technical Leader, fokus pada arsitektur sistem, e-commerce, dan AI.">
+  <meta property="og:description" content="IT Manager, Tech Leader, &amp; AI Enthusiast — DatascripMall.ID, Guardian, Bimbi, RawGuna, dan eksplorasi AI.">
   <meta property="og:url" content="https://ronal.id/">
   <meta property="og:type" content="website">
-  <meta property="og:image" content="https://ronal.id/assets/img/homeprofile.png">
+  <meta property="og:image" content="https://ronal.id/assets/img/ronal-avatar.jpg">
   <link rel="icon" href="/assets/img/favicon.ico">
   <link rel="icon" type="image/png" sizes="32x32" href="/assets/img/favicon-32x32.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/assets/css/style.css">
   <script>(function(){try{var t=localStorage.getItem('ronal_theme');if(t==='dark'){document.documentElement.setAttribute('data-theme','dark');}}catch(e){}})();</script>
   <script type="application/ld+json">
@@ -24,7 +24,7 @@
     "@type": "Person",
     "name": "Ronal",
     "url": "https://ronal.id/",
-    "image": "https://ronal.id/assets/img/homeprofile.png",
+    "image": "https://ronal.id/assets/img/ronal-avatar.jpg",
     "jobTitle": "Assistant IT Manager",
     "worksFor": { "@type": "Organization", "name": "PT Datascrip" },
     "sameAs": [
@@ -37,22 +37,36 @@
   </script>
 </head>
 <body>
+  <div class="aurora-bg" aria-hidden="true">
+    <div class="aurora-orb orb-1"></div>
+    <div class="aurora-orb orb-2"></div>
+    <div class="aurora-orb orb-3"></div>
+  </div>
+
   <header class="site-header">
-    <div class="container nav-inner">
-      <a href="/" class="brand">ronal.id</a>
-      <div class="nav-right">
-        <nav class="nav-links" aria-label="Navigasi Utama">
-          <a href="/" class="active" data-id="About" data-en="About">About</a>
-          <a href="/projects" data-id="Projects" data-en="Projects">Projects</a>
-          <a href="/uses" data-id="Uses" data-en="Uses">Uses</a>
-          <a href="/articles" data-id="Notes" data-en="Notes">Notes</a>
-        </nav>
-        <div class="nav-controls">
-          <button id="lang-toggle" class="ctrl-btn mono" type="button">ID / en</button>
-          <button id="theme-toggle" class="ctrl-btn mono" type="button">☾ Dark</button>
-        </div>
+    <div class="nav-pill">
+      <a href="/" class="brand">
+        <img src="/assets/img/ronal-avatar.jpg" alt="Ronal Avatar" class="brand-avatar">
+        <span>ronal.id</span>
+      </a>
+      <nav class="nav-links" aria-label="Navigasi Utama">
+        <a href="/" class="active">About</a>
+        <a href="/projects">Projects</a>
+        <a href="/uses">Uses</a>
+        <a href="/articles">Notes</a>
+      </nav>
+      <div class="nav-controls">
+        <button id="lang-toggle" class="ctrl-btn mono" type="button">ID / en</button>
+        <button id="theme-toggle" class="ctrl-btn mono" type="button">☾ Dark</button>
+        <button id="menu-toggle" class="ctrl-btn menu-toggle" type="button" aria-label="Menu">☰</button>
       </div>
     </div>
+    <nav id="mobile-nav" class="mobile-nav" aria-label="Menu Mobile">
+      <a href="/" class="active">About</a>
+      <a href="/projects">Projects</a>
+      <a href="/uses">Uses</a>
+      <a href="/articles">Notes</a>
+    </nav>
   </header>
 
   <main class="container">
@@ -60,138 +74,228 @@
     <section class="hero">
       <div class="hero-grid">
         <div>
-          <span class="eyebrow mono" data-id="Halo, saya Ronal" data-en="Hi, I'm Ronal">Halo, saya Ronal</span>
-          <h1>IT Manager &amp; AI Enthusiast.</h1>
+          <div class="live-pill mono">
+            <span class="pulse-dot"></span>
+            <span>Assistant IT Manager · PT Datascrip</span>
+          </div>
+          <h1 data-id="Halo, saya Ronal.<br><span class='grad-text'>IT Manager &amp; AI Enthusiast.</span>" data-en="Hi, I'm Ronal.<br><span class='grad-text'>IT Manager &amp; AI Enthusiast.</span>">
+            Halo, saya Ronal.<br><span class="grad-text">IT Manager &amp; AI Enthusiast.</span>
+          </h1>
           <div class="hero-bio">
-            <p data-id="Berangkat dari latar belakang <strong>Frontend Developer</strong> dan <strong>Technical Leader</strong> sejak 2014, saya sudah lebih dari satu dekade berkecimpung membangun dan mengelola sistem e-commerce berskala besar." data-en="Starting out as a <strong>Frontend Developer</strong> and <strong>Technical Leader</strong> since 2014, I bring over a decade of experience building and managing large-scale e-commerce systems.">
-              Berangkat dari latar belakang <strong>Frontend Developer</strong> dan <strong>Technical Leader</strong> sejak 2014, saya sudah lebih dari satu dekade berkecimpung membangun dan mengelola sistem e-commerce berskala besar.
+            <p data-id="Berangkat dari <strong>Frontend Developer</strong> dan <strong>Technical Leader</strong> sejak 2014, saya sudah lebih dari 10 tahun membangun dan memimpin operasional platform e-commerce berskala besar." data-en="Starting out as a <strong>Frontend Developer</strong> and <strong>Technical Leader</strong> since 2014, I bring over 10 years of experience building and leading large-scale e-commerce operations.">
+              Berangkat dari <strong>Frontend Developer</strong> dan <strong>Technical Leader</strong> sejak 2014, saya sudah lebih dari 10 tahun membangun dan memimpin operasional platform e-commerce berskala besar.
             </p>
-            <p data-id="Saat ini saya bertugas sebagai <strong>Assistant IT Manager</strong> di <strong>PT Datascrip (DatascripMall.ID)</strong> — menangani operasional teknologi end-to-end, integrasi ERP &amp; OMS, stabilitas sistem, sekaligus aktif mengeksplorasi penerapan AI untuk efisiensi kerja dan pengembangan produk digital." data-en="Currently serving as <strong>Assistant IT Manager</strong> at <strong>PT Datascrip (DatascripMall.ID)</strong> — overseeing end-to-end technology operations, ERP &amp; OMS integrations, and system reliability, while actively exploring practical AI adoption for productivity and digital products.">
-              Saat ini saya bertugas sebagai <strong>Assistant IT Manager</strong> di <strong>PT Datascrip (DatascripMall.ID)</strong> — menangani operasional teknologi end-to-end, integrasi ERP &amp; OMS, stabilitas sistem, sekaligus aktif mengeksplorasi penerapan AI untuk efisiensi kerja dan pengembangan produk digital.
+            <p data-id="Saat ini saya mengelola operasional teknologi end-to-end di <strong>DatascripMall.ID (PT Datascrip)</strong> — mulai dari arsitektur sistem, integrasi ERP &amp; OMS, hingga mendorong efisiensi lewat eksplorasi AI dan produk digital." data-en="Today I oversee end-to-end technology operations at <strong>DatascripMall.ID (PT Datascrip)</strong> — from system architecture and ERP/OMS integration to driving efficiency through practical AI and digital products.">
+              Saat ini saya mengelola operasional teknologi end-to-end di <strong>DatascripMall.ID (PT Datascrip)</strong> — mulai dari arsitektur sistem, integrasi ERP &amp; OMS, hingga mendorong efisiensi lewat eksplorasi AI dan produk digital.
             </p>
           </div>
 
           <div class="cta-row">
-            <a href="/projects" class="btn-primary" data-id="Lihat Projects →" data-en="View Projects →">Lihat Projects →</a>
+            <a href="#works" class="btn-primary" data-id="Lihat Karya &amp; Projects →" data-en="Explore Works &amp; Projects →">Lihat Karya &amp; Projects →</a>
             <a href="mailto:me@ronal.id" class="btn-secondary" data-id="Hubungi Saya" data-en="Contact Me">Hubungi Saya</a>
           </div>
 
           <div class="social-row mono">
-            <a href="https://www.linkedin.com/in/ronalgope/" target="_blank" rel="noopener">LinkedIn</a>
-            <a href="https://github.com/goperonal" target="_blank" rel="noopener">GitHub</a>
-            <a href="https://twitter.com/goperonal" target="_blank" rel="noopener">X</a>
-            <a href="https://www.instagram.com/ronalgope/" target="_blank" rel="noopener">Instagram</a>
-            <a href="https://wa.me/6285255807848" target="_blank" rel="noopener">WhatsApp</a>
+            <a href="https://www.linkedin.com/in/ronalgope/" target="_blank" rel="noopener" class="social-chip">LinkedIn ↗</a>
+            <a href="https://github.com/goperonal" target="_blank" rel="noopener" class="social-chip">GitHub ↗</a>
+            <a href="https://twitter.com/goperonal" target="_blank" rel="noopener" class="social-chip">X ↗</a>
+            <a href="https://www.instagram.com/ronalgope/" target="_blank" rel="noopener" class="social-chip">Instagram ↗</a>
+            <a href="https://wa.me/6285255807848" target="_blank" rel="noopener" class="social-chip">WhatsApp ↗</a>
           </div>
         </div>
 
-        <div class="portrait-wrap">
-          <img src="/assets/img/homeprofile.png" alt="Ronal" class="portrait-img">
+        <div class="avatar-stage">
+          <div class="avatar-frame">
+            <img src="/assets/img/ronal-avatar.jpg" alt="Ronal — IT Manager &amp; AI Enthusiast" class="avatar-img">
+            <div class="float-badge badge-tl">
+              <div class="badge-icon">⚡</div>
+              <div>
+                <strong>10+ Years</strong>
+                <span data-id="IT &amp; E-Commerce" data-en="IT &amp; E-Commerce">IT &amp; E-Commerce</span>
+              </div>
+            </div>
+            <div class="float-badge badge-br">
+              <div class="badge-icon">✦</div>
+              <div>
+                <strong>AI Enthusiast</strong>
+                <span>S2 MTI UPH</span>
+              </div>
+            </div>
+          </div>
         </div>
       </div>
     </section>
 
-    <!-- Work Experience -->
-    <section class="section" id="experience">
+    <!-- Featured Works (All Original + 2026 Projects Preserved!) -->
+    <section class="section reveal" id="works">
       <div class="section-head">
-        <h2 data-id="Pengalaman Kerja" data-en="Work Experience">Pengalaman Kerja</h2>
+        <div>
+          <div class="section-kicker mono">01 // SELECTED WORKS</div>
+          <h2 data-id="Karya &amp; Projects" data-en="Works &amp; Projects">Karya &amp; Projects</h2>
+        </div>
+        <a href="/projects" class="ctrl-btn mono" style="display:inline-flex;align-items:center;" data-id="Filter Semua →" data-en="View All →">Filter Semua →</a>
       </div>
 
-      <div class="exp-list">
-        <article class="exp-card">
-          <div class="exp-date mono" data-id="Mei 2025 — Sekarang" data-en="May 2025 — Present">Mei 2025 — Sekarang</div>
-          <div class="exp-body">
+      <div class="grid-3">
+        <article class="glass-card">
+          <div class="work-header">
+            <div class="work-logo-box"><img src="/assets/img/datascrip-logo.png" alt="DatascripMall.ID"></div>
+            <span class="work-tag mono">E-Commerce</span>
+          </div>
+          <h3>DatascripMall.ID</h3>
+          <p data-id="Platform e-commerce resmi PT Datascrip dengan integrasi ERP, payment gateway, marketplace, dan monitoring operasional end-to-end." data-en="Official e-commerce platform of PT Datascrip with ERP, payment gateway, marketplace integrations, and end-to-end operations.">
+            Platform e-commerce resmi PT Datascrip dengan integrasi ERP, payment gateway, marketplace, dan monitoring operasional end-to-end.
+          </p>
+          <a href="https://datascripmall.id/" target="_blank" rel="noopener" class="work-link mono">datascripmall.id ↗</a>
+        </article>
+
+        <article class="glass-card">
+          <div class="work-header">
+            <div class="work-logo-box"><img src="/assets/img/guardian-logo.png" alt="Guardian Indonesia"></div>
+            <span class="work-tag mono">Enterprise Retail</span>
+          </div>
+          <h3>Guardian Indonesia</h3>
+          <p data-id="Pengembangan e-commerce retail kesehatan &amp; kecantikan skala nasional lengkap dengan optimasi performa dan integrasi OMS." data-en="National health &amp; beauty retail e-commerce platform with performance optimization and OMS integration.">
+            Pengembangan e-commerce retail kesehatan &amp; kecantikan skala nasional lengkap dengan optimasi performa dan integrasi OMS.
+          </p>
+          <a href="https://guardianindonesia.co.id/" target="_blank" rel="noopener" class="work-link mono">guardianindonesia.co.id ↗</a>
+        </article>
+
+        <article class="glass-card">
+          <div class="work-header">
+            <div class="work-logo-box"><img src="/assets/img/bimbi-logo.png" alt="Bimbi"></div>
+            <span class="work-tag mono">Luxury Retail</span>
+          </div>
+          <h3>Bimbi</h3>
+          <p data-id="Storefront e-commerce fashion premium dengan kustomisasi UI/UX, kecepatan render optimal, dan alur belanja mobile-first." data-en="Premium fashion e-commerce storefront with custom UI/UX, fast rendering, and mobile-first shopping experience.">
+            Storefront e-commerce fashion premium dengan kustomisasi UI/UX, kecepatan render optimal, dan alur belanja mobile-first.
+          </p>
+          <a href="https://bimbi.com/" target="_blank" rel="noopener" class="work-link mono">bimbi.com ↗</a>
+        </article>
+
+        <article class="glass-card">
+          <div class="work-header">
+            <div class="work-mono-icon">RG</div>
+            <span class="work-tag mono">SaaS Suite</span>
+          </div>
+          <h3>RawGuna</h3>
+          <p data-id="Platform SaaS &amp; solusi digital untuk bisnis modern — termasuk GunaSite, GunaWash (POS Laundry multi-outlet), dan GunaChat." data-en="SaaS &amp; digital solutions platform for modern businesses — including GunaSite, GunaWash (multi-outlet Laundry POS), and GunaChat.">
+            Platform SaaS &amp; solusi digital untuk bisnis modern — termasuk GunaSite, GunaWash (POS Laundry multi-outlet), dan GunaChat.
+          </p>
+          <a href="https://rawguna.com/" target="_blank" rel="noopener" class="work-link mono">rawguna.com ↗</a>
+        </article>
+
+        <article class="glass-card">
+          <div class="work-header">
+            <div class="work-mono-icon">KG</div>
+            <span class="work-tag mono">Digital Media</span>
+          </div>
+          <h3>KATA GRUP Media</h3>
+          <p data-id="Modernisasi infrastruktur jaringan portal berita (katasatu.co.id, katarakyat.com, expresi.co) agar cepat, aman, dan SEO-ready." data-en="Infrastructure modernization for regional news portals (katasatu.co.id, katarakyat.com, expresi.co) built for speed and SEO.">
+            Modernisasi infrastruktur jaringan portal berita (katasatu.co.id, katarakyat.com, expresi.co) agar cepat, aman, dan SEO-ready.
+          </p>
+          <a href="https://katasatu.co.id/" target="_blank" rel="noopener" class="work-link mono">katasatu.co.id ↗</a>
+        </article>
+
+        <article class="glass-card">
+          <div class="work-header">
+            <div class="work-mono-icon">AI</div>
+            <span class="work-tag mono">Open Source</span>
+          </div>
+          <h3>agy-bridge &amp; AI Lab</h3>
+          <p data-id="Eksplorasi AI agent dan bridge komunikasi Telegram/Discord untuk otomasi workflow harian, dokumentasi, dan operasional server." data-en="AI agent explorations and Telegram/Discord bridge for daily workflow automation, documentation, and server operations.">
+            Eksplorasi AI agent dan bridge komunikasi Telegram/Discord untuk otomasi workflow harian, dokumentasi, dan operasional server.
+          </p>
+          <a href="https://github.com/goperonal" target="_blank" rel="noopener" class="work-link mono">github.com/goperonal ↗</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- Career Timeline -->
+    <section class="section reveal" id="experience">
+      <div class="section-head">
+        <div>
+          <div class="section-kicker mono">02 // EXPERIENCE</div>
+          <h2 data-id="Perjalanan Karier" data-en="Work Experience">Perjalanan Karier</h2>
+        </div>
+      </div>
+
+      <div class="timeline">
+        <article class="glass-card timeline-item">
+          <div class="exp-top">
             <h3>Assistant IT Manager</h3>
-            <p class="exp-company">PT Datascrip (DatascripMall.ID) · Jakarta Pusat</p>
-            <p data-id="Menjaga stabilitas operasional website e-commerce, menjembatani kebutuhan bisnis dan tim development, serta mengawasi integrasi ERP, payment gateway, marketplace, performa, dan keamanan sistem." data-en="Ensuring e-commerce platform stability, aligning business needs with development teams, and overseeing ERP, payment gateway, marketplace integrations, performance, and security.">
-              Menjaga stabilitas operasional website e-commerce, menjembatani kebutuhan bisnis dan tim development, serta mengawasi integrasi ERP, payment gateway, marketplace, performa, dan keamanan sistem.
-            </p>
+            <span class="exp-date mono" data-id="Mei 2025 — Sekarang" data-en="May 2025 — Present">Mei 2025 — Sekarang</span>
           </div>
+          <p class="exp-company">PT Datascrip (DatascripMall.ID) · Jakarta Pusat</p>
+          <p data-id="Menjaga stabilitas operasional e-commerce, menyelaraskan kebutuhan bisnis dan tim development, serta mengawasi integrasi ERP, payment gateway, marketplace, performa, dan keamanan sistem." data-en="Ensuring e-commerce stability, aligning business and development teams, and overseeing ERP, payment gateway, marketplace integrations, performance, and security.">
+            Menjaga stabilitas operasional e-commerce, menyelaraskan kebutuhan bisnis dan tim development, serta mengawasi integrasi ERP, payment gateway, marketplace, performa, dan keamanan sistem.
+          </p>
         </article>
 
-        <article class="exp-card">
-          <div class="exp-date mono" data-id="Mei 2020 — Mei 2025" data-en="May 2020 — May 2025">Mei 2020 — Mei 2025</div>
-          <div class="exp-body">
+        <article class="glass-card timeline-item">
+          <div class="exp-top">
             <h3>Assistant Manager — IT E-Commerce</h3>
-            <p class="exp-company">PT Koneksi Niaga Solusindo · Tangerang</p>
-            <p data-id="Memimpin tim backend, frontend, dan designer untuk pengembangan platform e-commerce Magento &amp; Shopify serta integrasi Order Management System (OMS) dengan sistem ERP klien." data-en="Led backend, frontend, and design teams building Magento &amp; Shopify e-commerce platforms and integrating Order Management Systems (OMS) with client ERP systems.">
-              Memimpin tim backend, frontend, dan designer untuk pengembangan platform e-commerce Magento &amp; Shopify serta integrasi Order Management System (OMS) dengan sistem ERP klien.
-            </p>
+            <span class="exp-date mono" data-id="Mei 2020 — Mei 2025" data-en="May 2020 — May 2025">Mei 2020 — Mei 2025</span>
           </div>
+          <p class="exp-company">PT Koneksi Niaga Solusindo · Tangerang</p>
+          <p data-id="Memimpin tim backend, frontend, dan designer untuk pengembangan e-commerce berbasis Magento &amp; Shopify serta integrasi Order Management System (OMS) dengan ERP klien." data-en="Led backend, frontend, and design teams building Magento &amp; Shopify e-commerce platforms and integrating OMS with client ERP systems.">
+            Memimpin tim backend, frontend, dan designer untuk pengembangan e-commerce berbasis Magento &amp; Shopify serta integrasi Order Management System (OMS) dengan ERP klien.
+          </p>
         </article>
 
-        <article class="exp-card">
-          <div class="exp-date mono" data-id="Mei 2018 — Mei 2020" data-en="May 2018 — May 2020">Mei 2018 — Mei 2020</div>
-          <div class="exp-body">
+        <article class="glass-card timeline-item">
+          <div class="exp-top">
             <h3>Technical Leader</h3>
-            <p class="exp-company">PT. Inovasi Informasi Indonesia · Tangerang</p>
-            <p data-id="Memimpin dan membimbing tim developer, melakukan review arsitektur &amp; standar kode, serta menangani integrasi payment gateway dan shipment aggregator di berbagai proyek." data-en="Led and mentored development teams, reviewed system architectures and coding standards, and managed payment gateway and shipment aggregator integrations.">
-              Memimpin dan membimbing tim developer, melakukan review arsitektur &amp; standar kode, serta menangani integrasi payment gateway dan shipment aggregator di berbagai proyek.
-            </p>
+            <span class="exp-date mono" data-id="Mei 2018 — Mei 2020" data-en="May 2018 — May 2020">Mei 2018 — Mei 2020</span>
           </div>
+          <p class="exp-company">PT. Inovasi Informasi Indonesia · Tangerang</p>
+          <p data-id="Memimpin dan membimbing tim developer, review arsitektur &amp; standar kode, serta mengelola integrasi payment gateway dan shipment aggregator di berbagai proyek." data-en="Led and mentored dev teams, reviewed architectures and coding standards, and managed payment gateway &amp; shipment aggregator integrations.">
+            Memimpin dan membimbing tim developer, review arsitektur &amp; standar kode, serta mengelola integrasi payment gateway dan shipment aggregator di berbagai proyek.
+          </p>
         </article>
 
-        <article class="exp-card">
-          <div class="exp-date mono" data-id="Apr 2014 — Mei 2018" data-en="Apr 2014 — May 2018">Apr 2014 — Mei 2018</div>
-          <div class="exp-body">
+        <article class="glass-card timeline-item">
+          <div class="exp-top">
             <h3>Frontend Web Developer</h3>
-            <p class="exp-company">PT. Inovasi Informasi Indonesia · Tangerang</p>
-            <p data-id="Mengembangkan UI/UX platform e-commerce, optimasi kecepatan halaman, kustomisasi tema, dan kolaborasi integrasi API bersama tim backend." data-en="Developed UI/UX for e-commerce platforms, optimized page performance, built custom themes, and collaborated on backend API integrations.">
-              Mengembangkan UI/UX platform e-commerce, optimasi kecepatan halaman, kustomisasi tema, dan kolaborasi integrasi API bersama tim backend.
-            </p>
+            <span class="exp-date mono" data-id="Apr 2014 — Mei 2018" data-en="Apr 2014 — May 2018">Apr 2014 — Mei 2018</span>
           </div>
+          <p class="exp-company">PT. Inovasi Informasi Indonesia · Tangerang</p>
+          <p data-id="Mengembangkan UI/UX platform e-commerce, optimasi performa halaman, custom theme, dan kolaborasi integrasi API bersama tim backend." data-en="Built UI/UX for e-commerce platforms, optimized frontend performance, crafted custom themes, and collaborated on backend API integrations.">
+            Mengembangkan UI/UX platform e-commerce, optimasi performa halaman, custom theme, dan kolaborasi integrasi API bersama tim backend.
+          </p>
         </article>
       </div>
     </section>
 
     <!-- Education -->
-    <section class="section" id="education">
+    <section class="section reveal" id="education">
       <div class="section-head">
-        <h2 data-id="Pendidikan" data-en="Education">Pendidikan</h2>
+        <div>
+          <div class="section-kicker mono">03 // EDUCATION</div>
+          <h2 data-id="Pendidikan" data-en="Education">Pendidikan</h2>
+        </div>
       </div>
 
       <div class="grid-2">
-        <article class="card">
-          <div class="card-meta mono">On-going</div>
+        <article class="glass-card">
+          <div class="work-header" style="margin-bottom:10px;">
+            <span class="work-tag mono">On-going</span>
+          </div>
           <h3 data-id="S2 Magister Teknik Informatika (MTI)" data-en="Master of Information Technology (M.Sc.)">S2 Magister Teknik Informatika (MTI)</h3>
-          <p class="card-sub">Universitas Pelita Harapan (UPH)</p>
-          <p data-id="Memperdalam cloud computing, sistem cerdas, dan efisiensi beban kerja AI." data-en="Focusing on cloud computing, intelligent systems, and AI workload efficiency.">
-            Memperdalam cloud computing, sistem cerdas, dan efisiensi beban kerja AI.
+          <p class="exp-company">Universitas Pelita Harapan (UPH)</p>
+          <p data-id="Fokus pada cloud computing, sistem cerdas, dan efisiensi beban kerja AI." data-en="Focusing on cloud computing, intelligent systems, and AI workload efficiency.">
+            Fokus pada cloud computing, sistem cerdas, dan efisiensi beban kerja AI.
           </p>
         </article>
 
-        <article class="card">
-          <div class="card-meta mono">2010 — 2015 · GPA 3.36</div>
+        <article class="glass-card">
+          <div class="work-header" style="margin-bottom:10px;">
+            <span class="work-tag mono">2010 — 2015 · GPA 3.36</span>
+          </div>
           <h3 data-id="S1 Teknologi Informasi" data-en="Bachelor's Degree in Information Technology">S1 Teknologi Informasi</h3>
-          <p class="card-sub">Universitas Kristen Duta Wacana (UKDW) · Yogyakarta</p>
+          <p class="exp-company">Universitas Kristen Duta Wacana (UKDW) · Yogyakarta</p>
           <p data-id="Asisten Dosen Algoritma &amp; Pemrograman serta Desain Komunikasi Visual; aktif di Departemen Multimedia Kampus." data-en="Teaching Assistant for Algorithm &amp; Programming and Visual Communication Design; Campus Multimedia volunteer.">
             Asisten Dosen Algoritma &amp; Pemrograman serta Desain Komunikasi Visual; aktif di Departemen Multimedia Kampus.
-          </p>
-        </article>
-      </div>
-    </section>
-
-    <!-- Initiatives -->
-    <section class="section">
-      <div class="section-head">
-        <h2 data-id="Inisiatif &amp; Eksplorasi" data-en="Initiatives &amp; Explorations">Inisiatif &amp; Eksplorasi</h2>
-        <a href="/projects" class="section-link" data-id="Semua Projects →" data-en="All Projects →">Semua Projects →</a>
-      </div>
-
-      <div class="grid-2">
-        <article class="card">
-          <div class="card-meta mono">SaaS &amp; Digital Solutions</div>
-          <h3><a href="https://rawguna.com" target="_blank" rel="noopener">RawGuna →</a></h3>
-          <p data-id="Membangun solusi digital dan platform SaaS untuk membantu operasional UMKM serta modernisasi media online." data-en="Building digital solutions and SaaS platforms to streamline SMB operations and modernize online media.">
-            Membangun solusi digital dan platform SaaS untuk membantu operasional UMKM serta modernisasi media online.
-          </p>
-        </article>
-
-        <article class="card">
-          <div class="card-meta mono">AI Enthusiast</div>
-          <h3><a href="/projects">AI Workflow &amp; Automation →</a></h3>
-          <p data-id="Eksplorasi pemanfaatan AI agent dalam alur kerja harian — mulai dari otomasi operasional, manajemen proyek, hingga riset." data-en="Exploring practical AI agent workflows for daily operations, project management, and research.">
-            Eksplorasi pemanfaatan AI agent dalam alur kerja harian — mulai dari otomasi operasional, manajemen proyek, hingga riset.
           </p>
         </article>
       </div>
@@ -200,11 +304,11 @@
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <span class="mono">© 2026 Ronal</span>
+      <span class="mono">© 2026 Ronal · ronal.id</span>
       <div class="social-row mono">
-        <a href="mailto:me@ronal.id">me@ronal.id</a>
-        <a href="https://www.linkedin.com/in/ronalgope/" target="_blank" rel="noopener">LinkedIn</a>
-        <a href="https://github.com/goperonal" target="_blank" rel="noopener">GitHub</a>
+        <a href="mailto:me@ronal.id" class="work-link">me@ronal.id</a>
+        <a href="https://www.linkedin.com/in/ronalgope/" target="_blank" rel="noopener" class="work-link">LinkedIn</a>
+        <a href="https://github.com/goperonal" target="_blank" rel="noopener" class="work-link">GitHub</a>
       </div>
     </div>
   </footer>
