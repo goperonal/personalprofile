@@ -51,7 +51,8 @@ body {
   color: var(--text);
   font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
   font-size: 15.5px;
-  line-height: 1.7;
+  line-height: 1.68;
+  letter-spacing: 0.004em;
   -webkit-font-smoothing: antialiased;
   overflow-x: clip;
   transition: background-color 0.25s ease, color 0.25s ease;
@@ -769,25 +770,112 @@ a { color: inherit; text-decoration: none; }
   .grid-3 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 
+.swipe-hint {
+  display: none;
+  font-size: 0.74rem;
+  color: var(--text-muted);
+  margin: -12px 0 12px;
+}
+
 /* Mobile */
 @media (max-width: 680px) {
-  .container { padding: 0 16px; }
+  .container { padding: 0 18px; }
   .site-header { top: 8px; padding: 0 12px; }
-  .nav-pill { height: 54px; padding: 0 10px; border-radius: 14px; }
+  .nav-pill { height: 52px; padding: 0 10px 0 12px; border-radius: 14px; }
   .nav-links { display: none; }
   .menu-toggle { display: inline-flex; }
-  .ctrl-btn { height: 32px; padding: 0 8px; font-size: 0.72rem; }
-  .hero { padding: 28px 0 28px; }
-  .hero h1 { font-size: 1.9rem; }
-  .hero-bio p { font-size: 0.94rem; }
-  .cta-row { flex-direction: column; }
-  .btn-primary, .btn-secondary { width: 100%; }
-  .visual-frame, .stage-stats { max-width: 100%; }
-  .grid-3, .grid-2 { grid-template-columns: 1fr; gap: 14px; }
+  .ctrl-btn { height: 32px; padding: 0 9px; font-size: 0.74rem; }
+
+  /* Compact Hero above-the-fold */
+  .hero { padding: 20px 0 24px; }
+  .hero-grid { gap: 20px; }
+  .visual-stage {
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 14px;
+  }
+  .visual-frame {
+    width: 112px;
+    max-width: 112px;
+    padding: 5px;
+    border-radius: 20px;
+    flex-shrink: 0;
+  }
+  .visual-frame::before { border-radius: 21px; }
+  .visual-img { border-radius: 15px; }
+  .stage-stats {
+    max-width: none;
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
+  .stat-pill {
+    padding: 8px 10px;
+    border-radius: 12px;
+    gap: 8px;
+  }
+  .badge-icon { width: 28px; height: 28px; border-radius: 8px; }
+  .stat-pill strong { font-size: 0.78rem; }
+  .stat-pill span { font-size: 0.7rem; }
+
+  .live-pill { font-size: 0.72rem; padding: 5px 11px; margin-bottom: 12px; }
+  .hero h1 { font-size: 1.8rem; margin-bottom: 12px; }
+  .hero-bio p { font-size: 0.91rem; margin-bottom: 10px; }
+  .cta-row {
+    display: grid;
+    grid-template-columns: 1.25fr 0.75fr;
+    gap: 8px;
+    margin: 18px 0 16px;
+  }
+  .btn-primary, .btn-secondary {
+    padding: 11px 12px;
+    font-size: 0.84rem;
+    border-radius: 11px;
+  }
+
+  /* 1-row clean icon-only social buttons on mobile */
+  .social-row { gap: 8px; flex-wrap: nowrap; }
+  .social-btn {
+    width: 40px;
+    height: 40px;
+    padding: 0;
+    justify-content: center;
+    border-radius: 11px;
+  }
+  .social-btn span { display: none; }
+  .social-btn svg { width: 17px; height: 17px; }
+
+  /* Horizontal snap-scroll carousel for Homepage Works */
+  .swipe-hint { display: block; }
+  #works .grid-3 {
+    display: flex;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    -webkit-overflow-scrolling: touch;
+    gap: 12px;
+    margin: 0 -18px;
+    padding: 4px 18px 14px;
+    scrollbar-width: none;
+  }
+  #works .grid-3::-webkit-scrollbar { display: none; }
+  #works .grid-3 .glass-card {
+    flex: 0 0 82%;
+    scroll-snap-align: start;
+  }
+
+  .grid-3, .grid-2 { grid-template-columns: 1fr; gap: 12px; }
   .glass-card { padding: 18px; border-radius: 16px; }
-  .section { padding: 32px 0; }
-  .timeline { padding-left: 20px; }
+  .section { padding: 28px 0; }
+  .section-head { margin-bottom: 18px; }
+  .timeline { padding-left: 18px; gap: 12px; }
   .timeline::before { left: 4px; }
-  .timeline-item::before { left: -21px; top: 20px; width: 10px; height: 10px; }
-  .social-btn { padding: 0 11px; height: 36px; font-size: 0.78rem; }
+  .timeline-item::before { left: -19px; top: 20px; width: 10px; height: 10px; }
+
+  /* Centered mobile footer */
+  .footer-inner {
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+    gap: 12px;
+  }
 }

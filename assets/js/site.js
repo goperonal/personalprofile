@@ -3,11 +3,19 @@
   const THEME_KEY = 'ronal_theme';
   const LANG_KEY = 'ronal_lang';
 
+  function isMobile() {
+    return window.matchMedia('(max-width: 680px)').matches;
+  }
+
   function applyTheme(theme) {
     document.documentElement.setAttribute('data-theme', theme);
     const btn = document.getElementById('theme-toggle');
     if (btn) {
-      btn.textContent = theme === 'dark' ? '☀ Light' : '☾ Dark';
+      if (isMobile()) {
+        btn.textContent = theme === 'dark' ? '☀' : '☾';
+      } else {
+        btn.textContent = theme === 'dark' ? '☀ Light' : '☾ Dark';
+      }
       btn.setAttribute('aria-label', theme === 'dark' ? 'Switch to light mode' : 'Switch to dark mode');
     }
   }
@@ -20,7 +28,11 @@
     });
     const btn = document.getElementById('lang-toggle');
     if (btn) {
-      btn.textContent = lang === 'id' ? 'ID / en' : 'id / EN';
+      if (isMobile()) {
+        btn.textContent = lang.toUpperCase();
+      } else {
+        btn.textContent = lang === 'id' ? 'ID / en' : 'id / EN';
+      }
     }
   }
 
