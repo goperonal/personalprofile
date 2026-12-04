@@ -3,14 +3,14 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Alat &amp; Kebiasaan Kerja — Ronal (ronal.id)</title>
-  <meta name="description" content="Perangkat, alat kolaborasi, dan ekosistem AI yang saya gunakan sehari-hari untuk bekerja dan belajar.">
+  <title>Uses — Ronal (ronal.id)</title>
+  <meta name="description" content="Perangkat dan tools produktivitas serta AI yang saya gunakan sehari-hari.">
   <link rel="canonical" href="https://ronal.id/uses">
   <link rel="icon" href="/assets/img/favicon.ico">
   <link rel="icon" type="image/png" sizes="32x32" href="/assets/img/favicon-32x32.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,wght@1,400&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/assets/css/style.css">
   <script>(function(){try{var t=localStorage.getItem('ronal_theme');if(t==='dark'){document.documentElement.setAttribute('data-theme','dark');}}catch(e){}})();</script>
 </head>
@@ -20,10 +20,10 @@
       <a href="/" class="brand">ronal.id</a>
       <div class="nav-right">
         <nav class="nav-links" aria-label="Navigasi Utama">
-          <a href="/" data-id="Tentang" data-en="About">Tentang</a>
-          <a href="/projects" data-id="Proyek" data-en="Projects">Proyek</a>
-          <a href="/uses" class="active" data-id="Alat" data-en="Uses">Alat</a>
-          <a href="/articles" data-id="Catatan" data-en="Notes">Catatan</a>
+          <a href="/" data-id="About" data-en="About">About</a>
+          <a href="/projects" data-id="Projects" data-en="Projects">Projects</a>
+          <a href="/uses" class="active" data-id="Uses" data-en="Uses">Uses</a>
+          <a href="/articles" data-id="Notes" data-en="Notes">Notes</a>
         </nav>
         <div class="nav-controls">
           <button id="lang-toggle" class="ctrl-btn mono" type="button">ID / en</button>
@@ -34,41 +34,46 @@
   </header>
 
   <main class="container">
-    <section class="intro" style="padding-bottom:20px;">
-      <h1 style="margin-bottom:8px;" data-id="Alat yang Saya Pakai" data-en="Tools I Use">Alat yang Saya Pakai</h1>
-      <p class="intro-role" data-id="Ringkasan perangkat lunak dan ekosistem AI yang mendukung produktivitas saya sehari-hari." data-en="A quiet overview of the software and AI tools that support my daily work.">
-        Ringkasan perangkat lunak dan ekosistem AI yang mendukung produktivitas saya sehari-hari.
+    <section class="page-head">
+      <h1>Uses</h1>
+      <p data-id="Tools dan ekosistem AI yang saya pakai sehari-hari untuk kerja, manajemen tim, dan riset." data-en="Tools and AI workflows I rely on daily for work, team management, and research.">
+        Tools dan ekosistem AI yang saya pakai sehari-hari untuk kerja, manajemen tim, dan riset.
       </p>
     </section>
 
-    <section class="section">
-      <h2 class="section-title mono" data-id="Produktivitas &amp; AI" data-en="Productivity &amp; AI">Produktivitas &amp; AI</h2>
-      <div class="project-item">
-        <div class="project-top"><h3>Obsidian</h3><span class="project-tag mono">Knowledge Base</span></div>
-        <p data-id="Pusat catatan pribadi, dokumentasi arsitektur, dan basis pengetahuan riset yang tersinkronisasi lintas perangkat." data-en="Personal second brain for architecture notes, operational documentation, and academic research.">
-          Pusat catatan pribadi, dokumentasi arsitektur, dan basis pengetahuan riset yang tersinkronisasi lintas perangkat.
-        </p>
-      </div>
-      <div class="project-item">
-        <div class="project-top"><h3>Antigravity CLI &amp; MCP</h3><span class="project-tag mono">AI Assistant</span></div>
-        <p data-id="Asisten AI berbasis terminal yang terintegrasi dengan workflow harian, manajemen proyek, dan otomatisasi." data-en="Terminal-native AI assistant integrated into daily engineering, project tracking, and automation workflows.">
-          Asisten AI berbasis terminal yang terintegrasi dengan workflow harian, manajemen proyek, dan otomatisasi.
-        </p>
-      </div>
-      <div class="project-item">
-        <div class="project-top"><h3>Plane (Self-Hosted)</h3><span class="project-tag mono">Project Management</span></div>
-        <p data-id="Pengelolaan roadmap produk, sprint, dan kolaborasi tim engineering." data-en="Product roadmap planning, sprint tracking, and engineering team collaboration.">
-          Pengelolaan roadmap produk, sprint, dan kolaborasi tim engineering.
-        </p>
-      </div>
-    </section>
+    <section class="section" style="padding-top:28px;">
+      <div class="grid-2">
+        <article class="card">
+          <div class="card-meta mono">Knowledge Base</div>
+          <h3>Obsidian</h3>
+          <p data-id="Pusat catatan pribadi, dokumentasi arsitektur, dan basis pengetahuan riset yang selalu tersinkronisasi lintas perangkat." data-en="Personal knowledge base for architecture notes, documentation, and research synced across devices.">
+            Pusat catatan pribadi, dokumentasi arsitektur, dan basis pengetahuan riset yang selalu tersinkronisasi lintas perangkat.
+          </p>
+        </article>
 
-    <section class="section">
-      <h2 class="section-title mono" data-id="Prinsip Kerja" data-en="Working Principles">Prinsip Kerja</h2>
-      <div class="intro-bio">
-        <p data-id="Saya lebih memilih sistem yang <strong>sederhana, stabil, dan mudah dirawat</strong> dibanding arsitektur yang rumit tanpa kebutuhan jelas — situs ini sendiri sengaja dibangun dari HTML statis murni tanpa database agar selalu cepat dan bebas beban perawatan." data-en="I prefer systems that are <strong>simple, reliable, and easy to maintain</strong> over unnecessary complexity — this site itself is intentionally built with plain static HTML and zero database so it stays fast and effortless to run.">
-          Saya lebih memilih sistem yang <strong>sederhana, stabil, dan mudah dirawat</strong> dibanding arsitektur yang rumit tanpa kebutuhan jelas — situs ini sendiri sengaja dibangun dari HTML statis murni tanpa database agar selalu cepat dan bebas beban perawatan.
-        </p>
+        <article class="card">
+          <div class="card-meta mono">AI Workflow</div>
+          <h3>Antigravity CLI &amp; MCP</h3>
+          <p data-id="Asisten AI di terminal yang terintegrasi langsung dengan alur kerja harian, manajemen task, dan otomasi operasional." data-en="Terminal-native AI assistant integrated into daily engineering, task management, and operations.">
+            Asisten AI di terminal yang terintegrasi langsung dengan alur kerja harian, manajemen task, dan otomasi operasional.
+          </p>
+        </article>
+
+        <article class="card">
+          <div class="card-meta mono">Project Tracking</div>
+          <h3>Plane (Self-Hosted)</h3>
+          <p data-id="Mengelola roadmap produk, pembagian sprint, dan kolaborasi tim engineering." data-en="Managing product roadmaps, sprints, and engineering team collaboration.">
+            Mengelola roadmap produk, pembagian sprint, dan kolaborasi tim engineering.
+          </p>
+        </article>
+
+        <article class="card">
+          <div class="card-meta mono">Philosophy</div>
+          <h3 data-id="Simpel &amp; Andal" data-en="Simple &amp; Reliable">Simpel &amp; Andal</h3>
+          <p data-id="Situs ini sendiri sengaja dibangun dengan HTML statis murni tanpa database — ringan, cepat, dan minim beban maintenance." data-en="This site itself is intentionally built with plain static HTML and zero database — fast, light, and effortless to maintain.">
+            Situs ini sendiri sengaja dibangun dengan HTML statis murni tanpa database — ringan, cepat, dan minim beban maintenance.
+          </p>
+        </article>
       </div>
     </section>
   </main>
@@ -76,7 +81,7 @@
   <footer class="site-footer">
     <div class="container footer-inner">
       <span class="mono">© 2026 Ronal</span>
-      <a href="mailto:me@ronal.id" class="prose-link mono">me@ronal.id</a>
+      <a href="mailto:me@ronal.id" class="mono">me@ronal.id</a>
     </div>
   </footer>
   <script src="/assets/js/site.js"></script>

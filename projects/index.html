@@ -3,14 +3,14 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Proyek — Ronal (ronal.id)</title>
-  <meta name="description" content="Daftar proyek dan inisiatif yang pernah dipimpin dan dibangun oleh Ronal di bidang e-commerce, SaaS, media digital, dan AI.">
+  <title>Projects — Ronal (ronal.id)</title>
+  <meta name="description" content="Daftar proyek e-commerce, produk SaaS, media digital, dan eksplorasi AI oleh Ronal.">
   <link rel="canonical" href="https://ronal.id/projects">
   <link rel="icon" href="/assets/img/favicon.ico">
   <link rel="icon" type="image/png" sizes="32x32" href="/assets/img/favicon-32x32.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,wght@1,400&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/assets/css/style.css">
   <script>(function(){try{var t=localStorage.getItem('ronal_theme');if(t==='dark'){document.documentElement.setAttribute('data-theme','dark');}}catch(e){}})();</script>
 </head>
@@ -20,10 +20,10 @@
       <a href="/" class="brand">ronal.id</a>
       <div class="nav-right">
         <nav class="nav-links" aria-label="Navigasi Utama">
-          <a href="/" data-id="Tentang" data-en="About">Tentang</a>
-          <a href="/projects" class="active" data-id="Proyek" data-en="Projects">Proyek</a>
-          <a href="/uses" data-id="Alat" data-en="Uses">Alat</a>
-          <a href="/articles" data-id="Catatan" data-en="Notes">Catatan</a>
+          <a href="/" data-id="About" data-en="About">About</a>
+          <a href="/projects" class="active" data-id="Projects" data-en="Projects">Projects</a>
+          <a href="/uses" data-id="Uses" data-en="Uses">Uses</a>
+          <a href="/articles" data-id="Notes" data-en="Notes">Notes</a>
         </nav>
         <div class="nav-controls">
           <button id="lang-toggle" class="ctrl-btn mono" type="button">ID / en</button>
@@ -34,69 +34,61 @@
   </header>
 
   <main class="container">
-    <section class="intro" style="padding-bottom:20px;">
-      <h1 style="margin-bottom:8px;" data-id="Proyek &amp; Inisiatif" data-en="Projects &amp; Initiatives">Proyek &amp; Inisiatif</h1>
-      <p class="intro-role" data-id="Beberapa karya dan sistem yang saya pimpin, rancang, dan kembangkan." data-en="Selected systems and initiatives I have led, architected, and built.">
-        Beberapa karya dan sistem yang saya pimpin, rancang, dan kembangkan.
+    <section class="page-head">
+      <h1>Projects</h1>
+      <p data-id="Beberapa proyek dan inisiatif yang saya pimpin, kelola, dan kembangkan." data-en="Selected projects and initiatives I have led, managed, and built.">
+        Beberapa proyek dan inisiatif yang saya pimpin, kelola, dan kembangkan.
       </p>
     </section>
 
-    <section class="section" style="padding-top:20px;border-top:none;">
+    <section class="section" style="padding-top:28px;">
       <div class="filter-bar">
         <button class="filter-btn active" data-filter="all" data-id="Semua" data-en="All">Semua</button>
-        <button class="filter-btn" data-filter="enterprise" data-id="E-Commerce" data-en="E-Commerce">E-Commerce</button>
-        <button class="filter-btn" data-filter="saas" data-id="Produk &amp; Media" data-en="Products &amp; Media">Produk &amp; Media</button>
-        <button class="filter-btn" data-filter="ai" data-id="Eksplorasi AI" data-en="AI Lab">Eksplorasi AI</button>
+        <button class="filter-btn" data-filter="enterprise">E-Commerce</button>
+        <button class="filter-btn" data-filter="saas">SaaS &amp; Media</button>
+        <button class="filter-btn" data-filter="ai">AI &amp; Automation</button>
       </div>
 
-      <div class="project-item project-card" data-cat="enterprise">
-        <div class="project-top">
+      <div class="grid-2">
+        <article class="card project-card" data-cat="enterprise">
+          <div class="card-meta mono">PT Datascrip · 2025 — Sekarang</div>
           <h3>DatascripMall.ID</h3>
-          <span class="project-tag mono">PT Datascrip · 2025 — Sekarang</span>
-        </div>
-        <p data-id="Pengelolaan operasional e-commerce, penyelarasan fitur bisnis-teknis, serta integrasi ERP, payment gateway, dan marketplace." data-en="E-commerce operations management, business-engineering alignment, and ERP, payment gateway, and marketplace integrations.">
-          Pengelolaan operasional e-commerce, penyelarasan fitur bisnis-teknis, serta integrasi ERP, payment gateway, dan marketplace.
-        </p>
-      </div>
+          <p data-id="Mengelola stabilitas operasional e-commerce, koordinasi pengembangan fitur bisnis-teknis, serta integrasi ERP, payment gateway, dan marketplace." data-en="Managing e-commerce operations stability, business-engineering feature delivery, and ERP, payment gateway, and marketplace integrations.">
+            Mengelola stabilitas operasional e-commerce, koordinasi pengembangan fitur bisnis-teknis, serta integrasi ERP, payment gateway, dan marketplace.
+          </p>
+        </article>
 
-      <div class="project-item project-card" data-cat="saas">
-        <div class="project-top">
-          <h3><a href="https://rawguna.com" target="_blank" rel="noopener" class="prose-link">RawGuna</a></h3>
-          <span class="project-tag mono">SaaS Suite</span>
-        </div>
-        <p data-id="Platform solusi digital multi-tenant termasuk GunaSite, GunaWash (POS Laundry multi-outlet), dan GunaChat untuk membantu operasional UMKM." data-en="Multi-tenant digital solutions platform including GunaSite, GunaWash (multi-outlet Laundry POS), and GunaChat for growing businesses.">
-          Platform solusi digital multi-tenant termasuk GunaSite, GunaWash (POS Laundry multi-outlet), dan GunaChat untuk membantu operasional UMKM.
-        </p>
-      </div>
+        <article class="card project-card" data-cat="saas">
+          <div class="card-meta mono">PT Rawguna Inovasi Nusantara</div>
+          <h3><a href="https://rawguna.com" target="_blank" rel="noopener">RawGuna SaaS Suite →</a></h3>
+          <p data-id="Ekosistem produk SaaS untuk bisnis modern, mencakup GunaSite (Web Builder), GunaWash (POS Laundry multi-outlet), dan GunaChat." data-en="SaaS product ecosystem for modern businesses, including GunaSite (Web Builder), GunaWash (multi-outlet Laundry POS), and GunaChat.">
+            Ekosistem produk SaaS untuk bisnis modern, mencakup GunaSite (Web Builder), GunaWash (POS Laundry multi-outlet), dan GunaChat.
+          </p>
+        </article>
 
-      <div class="project-item project-card" data-cat="saas">
-        <div class="project-top">
+        <article class="card project-card" data-cat="saas">
+          <div class="card-meta mono">Digital Media</div>
           <h3>KATA GRUP Media Network</h3>
-          <span class="project-tag mono">Digital Media</span>
-        </div>
-        <p data-id="Modernisasi infrastruktur dan migrasi portal berita regional (katasatu.co.id, katarakyat.com, expresi.co) agar lebih cepat, aman, dan ramah SEO." data-en="Infrastructure modernization and migration of regional news portals (katasatu.co.id, katarakyat.com, expresi.co) for speed, security, and SEO.">
-          Modernisasi infrastruktur dan migrasi portal berita regional (katasatu.co.id, katarakyat.com, expresi.co) agar lebih cepat, aman, dan ramah SEO.
-        </p>
-      </div>
+          <p data-id="Modernisasi infrastruktur dan migrasi jaringan portal berita regional (katasatu.co.id, katarakyat.com, expresi.co) agar lebih cepat, aman, dan ramah SEO." data-en="Infrastructure modernization and migration of regional news portals (katasatu.co.id, katarakyat.com, expresi.co) for speed, security, and SEO.">
+            Modernisasi infrastruktur dan migrasi jaringan portal berita regional (katasatu.co.id, katarakyat.com, expresi.co) agar lebih cepat, aman, dan ramah SEO.
+          </p>
+        </article>
 
-      <div class="project-item project-card" data-cat="ai">
-        <div class="project-top">
-          <h3><a href="https://github.com/goperonal/agy-bridge" target="_blank" rel="noopener" class="prose-link">agy-bridge</a></h3>
-          <span class="project-tag mono">AI Workflow · Open Source</span>
-        </div>
-        <p data-id="Jembatan komunikasi ringan antara CLI AI dan Telegram/Discord untuk otomatisasi tugas harian, dokumentasi, serta pemantauan server." data-en="Lightweight bridge connecting AI CLI agents with Telegram/Discord for daily workflow automation, documentation, and server monitoring.">
-          Jembatan komunikasi ringan antara CLI AI dan Telegram/Discord untuk otomatisasi tugas harian, dokumentasi, serta pemantauan server.
-        </p>
-      </div>
+        <article class="card project-card" data-cat="ai">
+          <div class="card-meta mono">Open Source · AI Workflow</div>
+          <h3><a href="https://github.com/goperonal/agy-bridge" target="_blank" rel="noopener">agy-bridge →</a></h3>
+          <p data-id="Bridge ringan yang menghubungkan AI CLI dengan Telegram dan Discord untuk produktivitas harian, dokumentasi, dan monitoring operasional." data-en="Lightweight bridge connecting AI CLI with Telegram and Discord for daily productivity, documentation, and operational monitoring.">
+            Bridge ringan yang menghubungkan AI CLI dengan Telegram dan Discord untuk produktivitas harian, dokumentasi, dan monitoring operasional.
+          </p>
+        </article>
 
-      <div class="project-item project-card" data-cat="enterprise">
-        <div class="project-top">
+        <article class="card project-card" data-cat="enterprise">
+          <div class="card-meta mono">Enterprise Retail</div>
           <h3>Guardian Indonesia &amp; Bimbi</h3>
-          <span class="project-tag mono">Enterprise Retail</span>
-        </div>
-        <p data-id="Pengembangan antarmuka e-commerce skala besar, optimasi kecepatan halaman, serta integrasi OMS dan sistem ERP klien." data-en="Large-scale retail e-commerce storefronts, frontend performance optimization, and client OMS/ERP integrations.">
-          Pengembangan antarmuka e-commerce skala besar, optimasi kecepatan halaman, serta integrasi OMS dan sistem ERP klien.
-        </p>
+          <p data-id="Pengembangan storefront e-commerce berskala besar, optimasi kecepatan halaman, serta integrasi OMS dan ERP klien." data-en="Large-scale retail e-commerce storefronts, frontend performance optimization, and client OMS/ERP integrations.">
+            Pengembangan storefront e-commerce berskala besar, optimasi kecepatan halaman, serta integrasi OMS dan ERP klien.
+          </p>
+        </article>
       </div>
     </section>
   </main>
@@ -104,7 +96,7 @@
   <footer class="site-footer">
     <div class="container footer-inner">
       <span class="mono">© 2026 Ronal</span>
-      <a href="mailto:me@ronal.id" class="prose-link mono">me@ronal.id</a>
+      <a href="mailto:me@ronal.id" class="mono">me@ronal.id</a>
     </div>
   </footer>
   <script src="/assets/js/site.js"></script>
