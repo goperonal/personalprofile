@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Catatan Teknis &amp; Riset AI — Ronal (ronal.id)</title>
+  <meta name="description" content="Catatan teknis, arsitektur SaaS, DevOps zero-downtime, dan riset AI dari Ronal.">
+  <link rel="canonical" href="https://ronal.id/articles">
+  <link rel="icon" href="/assets/img/favicon.ico">
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/img/favicon-32x32.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/css/style.css">
+  <script>(function(){try{var t=localStorage.getItem('ronal_theme');if(t==='dark'){document.documentElement.setAttribute('data-theme','dark');}}catch(e){}})();</script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="/" class="brand">
+        <img src="/assets/img/profile.jpeg" alt="Ronal" class="brand-avatar">
+        <span>ronal.id</span>
+        <span class="brand-tag mono">AI · SaaS</span>
+      </a>
+      <nav class="nav-links" aria-label="Navigasi Utama">
+        <a href="/" data-id="Tentang" data-en="About">Tentang</a>
+        <a href="/projects" data-id="Proyek" data-en="Projects">Proyek</a>
+        <a href="/uses" data-id="Stack &amp; AI" data-en="Uses &amp; AI">Stack &amp; AI</a>
+        <a href="/articles" class="active" data-id="Catatan" data-en="Notes">Catatan</a>
+      </nav>
+      <div class="nav-controls">
+        <button id="lang-toggle" class="pill-btn mono" type="button">ID / en</button>
+        <button id="theme-toggle" class="pill-btn mono" type="button">☾ Dark</button>
+        <button id="menu-toggle" class="pill-btn menu-toggle" type="button" aria-label="Menu">☰</button>
+      </div>
+    </div>
+    <nav id="mobile-nav" class="mobile-nav">
+      <a href="/" data-id="Tentang" data-en="About">Tentang</a>
+      <a href="/projects" data-id="Proyek" data-en="Projects">Proyek</a>
+      <a href="/uses" data-id="Stack &amp; AI" data-en="Uses &amp; AI">Stack &amp; AI</a>
+      <a href="/articles" class="active" data-id="Catatan" data-en="Notes">Catatan</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="section">
+      <div class="section-head">
+        <div>
+          <div class="section-kicker mono" data-id="CATATAN &amp; RISET" data-en="WRITING &amp; RESEARCH">CATATAN &amp; RISET</div>
+          <h1 style="font-size:clamp(1.8rem,3.5vw,2.5rem);" data-id="Catatan Teknis &amp; AI" data-en="Engineering &amp; AI Notes">Catatan Teknis &amp; AI</h1>
+        </div>
+      </div>
+
+      <div class="timeline">
+        <article class="timeline-item">
+          <div class="timeline-year mono">Des 2026 · AI Ops</div>
+          <div>
+            <h3 data-id="Membangun Sistem Multi-Agen AI Otonom dengan Obsidian Vault &amp; MCP" data-en="Building Autonomous Multi-Agent AI Systems with Obsidian Vault &amp; MCP">Membangun Sistem Multi-Agen AI Otonom dengan Obsidian Vault &amp; MCP</h3>
+            <p data-id="Bagaimana memisahkan domain DevOps, keuangan, dan riset akademik ke beberapa agen CLI dengan memori bersama, Safety Gate hooks, dan jadwal cron 0-token." data-en="Separating DevOps, finance, and academic research across specialized CLI agents with shared memory, Safety Gate hooks, and 0-token cron jobs.">
+              Bagaimana memisahkan domain DevOps, keuangan, dan riset akademik ke beberapa agen CLI dengan memori bersama, Safety Gate hooks, dan jadwal cron 0-token.
+            </p>
+          </div>
+        </article>
+
+        <article class="timeline-item">
+          <div class="timeline-year mono">Nov 2026 · Media Infra</div>
+          <div>
+            <h3 data-id="Migrasi Zero-Downtime Portal Berita WordPress ke Next.js 16 + Payload CMS" data-en="Zero-Downtime Migration from WordPress News Portals to Next.js 16 + Payload CMS">Migrasi Zero-Downtime Portal Berita WordPress ke Next.js 16 + Payload CMS</h3>
+            <p data-id="Strategi dual-run staging, migrasi idempoten 10.000+ artikel beserta permalink asli, dan micro-caching Nginx untuk menjaga SEO &amp; Google News tetap utuh." data-en="Dual-run staging strategy, idempotent migration of 10,000+ articles preserving exact permalinks, and Nginx micro-caching to protect SEO &amp; Google News rankings.">
+              Strategi dual-run staging, migrasi idempoten 10.000+ artikel beserta permalink asli, dan micro-caching Nginx untuk menjaga SEO &amp; Google News tetap utuh.
+            </p>
+          </div>
+        </article>
+
+        <article class="timeline-item">
+          <div class="timeline-year mono">Nov 2026 · Research</div>
+          <div>
+            <h3 data-id="Efisiensi Token SLM di Perangkat Edge: Prefix KV-Cache &amp; Constrained JSON" data-en="Edge SLM Token Efficiency: Prefix KV-Cache &amp; Constrained JSON">Efisiensi Token SLM di Perangkat Edge: Prefix KV-Cache &amp; Constrained JSON</h3>
+            <p data-id="Catatan eksperimen riset S2 MTI UPH tentang bagaimana kombinasi KV-Cache, grammar GBNF, dan pemadatan prompt menekan latensi TTFT &amp; konsumsi token pada perangkat terbatas." data-en="M.Sc. Informatics (UPH) research notes on combining KV-Cache, GBNF grammars, and prompt compaction to slash TTFT latency and token budgets on constrained edge hardware.">
+              Catatan eksperimen riset S2 MTI UPH tentang bagaimana kombinasi KV-Cache, grammar GBNF, dan pemadatan prompt menekan latensi TTFT &amp; konsumsi token pada perangkat terbatas.
+            </p>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="mono">© 2026 Ronal</div>
+      <div class="social-row mono">
+        <a href="/">Home</a>
+        <a href="/projects">Projects</a>
+        <a href="mailto:me@ronal.id">me@ronal.id</a>
+      </div>
+    </div>
+  </footer>
+  <script src="/assets/js/site.js"></script>
+</body>
+</html>
