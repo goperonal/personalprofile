@@ -65,10 +65,76 @@
     }
 
     const header = document.querySelector('.site-header');
-    if (header) {
-      const onScroll = () => header.classList.toggle('scrolled', window.scrollY > 12);
-      onScroll();
-      window.addEventListener('scroll', onScroll, { passive: true });
+    const progressBar = document.getElementById('scroll-progress');
+    const backToTop = document.getElementById('back-to-top');
+
+    const onScroll = () => {
+      const y = window.scrollY;
+      if (header) header.classList.toggle('scrolled', y > 12);
+      if (progressBar) {
+        const docH = document.documentElement.scrollHeight - window.innerHeight;
+        const pct = docH > 0 ? Math.min(100, Math.max(0, (y / docH) * 100)) : 0;
+        progressBar.style.width = pct.toFixed(1) + '%';
+      }
+      if (backToTop) {
+        backToTop.classList.toggle('visible', y > 400);
+      }
+    };
+    onScroll();
+    window.addEventListener('scroll', onScroll, { passive: true });
+
+    if (backToTop) {
+      backToTop.addEventListener('click', () => {
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      });
+    }
+
+    // Mobile Works Carousel Dots
+    const worksGrid = document.querySelector('#works .grid-3');
+    const worksDots = document.getElementById('works-dots');
+    if (worksGrid && worksDots) {
+      const cards = Array.from(worksGrid.querySelectorAll('.glass-card'));
+      worksDots.innerHTML = '';
+      const dots = cards.map((_, idx) => {
+        const dot = document.createElement('button');
+        dot.type = 'button';
+        dot.className = 'carousel-dot' + (idx === 0 ? ' active' : '');
+        dot.setAttribute('aria-label', 'Slide ' + (idx + 1));
+        dot.addEventListener('click', () => {
+          const target = cards[idx];
+          if (target) {
+            worksGrid.scrollTo({
+              left: target.offsetLeft - 18,
+              behavior: 'smooth',
+            });
+          }
+        });
+        worksDots.appendChild(dot);
+        return dot;
+      });
+
+      let ticking = false;
+      const syncDots = () => {
+        ticking = false;
+        if (!cards.length) return;
+        const scrollLeft = worksGrid.scrollLeft;
+        let activeIdx = 0;
+        let minDiff = Infinity;
+        cards.forEach((card, idx) => {
+          const diff = Math.abs(card.offsetLeft - 18 - scrollLeft);
+          if (diff < minDiff) {
+            minDiff = diff;
+            activeIdx = idx;
+          }
+        });
+        dots.forEach((d, idx) => d.classList.toggle('active', idx === activeIdx));
+      };
+      worksGrid.addEventListener('scroll', () => {
+        if (!ticking) {
+          ticking = true;
+          window.requestAnimationFrame(syncDots);
+        }
+      }, { passive: true });
     }
 
     const menuBtn = document.getElementById('menu-toggle');
