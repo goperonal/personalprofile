@@ -26,6 +26,10 @@
       const val = el.getAttribute('data-' + lang);
       if (val !== null) el.innerHTML = val;
     });
+    document.querySelectorAll('[data-href-id][data-href-en]').forEach((el) => {
+      const href = el.getAttribute('data-href-' + lang);
+      if (href) el.setAttribute('href', href);
+    });
     const btn = document.getElementById('lang-toggle');
     if (btn) {
       if (isMobile()) {
