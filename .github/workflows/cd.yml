@@ -6,12 +6,15 @@ on:
       - main
   workflow_dispatch:
 
+permissions: {}
+
 concurrency:
   group: deploy-ronal-id-static
   cancel-in-progress: false
 
 jobs:
   deploy:
+    if: github.repository == 'goperonal/personalprofile' && github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     steps:
       - name: Deploy via SSH
